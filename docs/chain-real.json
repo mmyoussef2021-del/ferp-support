@@ -1,0 +1,37 @@
+{
+ "meta": {
+  "title": "اختبار سلسلة حوار — نفس تلات أسئلة محمد على الخدمة الحيّة",
+  "version": "1.0"
+ },
+ "turns": [
+  {
+   "id": 1,
+   "question": "اراي اقدر اعمل صنف تصنيع و اربطة بوجبة",
+   "expect_keywords": [
+    "أمر التصنيع",
+    "تصنيع"
+   ],
+   "expect_source_contains": "236"
+  },
+  {
+   "id": 2,
+   "question": "يعني إيه؟",
+   "expect_keywords": [
+    "تصنيع",
+    "وصفة",
+    "مكونات"
+   ],
+   "expect_source_contains": "236"
+  },
+  {
+   "id": 3,
+   "question": "اه انت لسه بتقول اي هخص",
+   "expect_keywords": [
+    "تصنيع",
+    "مكونات",
+    "وجبة"
+   ],
+   "expect_source_contains": "236"
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "meta": {
+  "title": "أسئلة بصياغة محمد الحقيقية (عامية سريعة، زي الكتابة على الموبايل)",
+  "version": "1.0",
+  "note": "نفس الحقيقة المرجعية بتاعة docs/questions.json لكن بصياغة عميل حقيقي بيكتب بسرعة."
+ },
+ "questions": [
+  {
+   "id": 1,
+   "question": "عايز اعمل تحويل مخزني باستلام يدوي ازاي",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "نظام إدارة المطاعم ويب — ص 226-231"
+  },
+  {
+   "id": 2,
+   "question": "ايه الفرق بين الاستلام الالي واليدوي في المخزن",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "نظام إدارة المطاعم ويب — ص 229-234 / قرارات وممارسة"
+  },
+  {
+   "id": 3,
+   "question": "في فرق في الجرد عندي ازاي اسجله",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "نظام إدارة المطاعم ويب — ص 236-242"
+  },
+  {
+   "id": 4,
+   "question": "تقرير الاقفال اليومي ده بيقيس ايه",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "نظام إدارة المطاعم ويب — ص 205-210"
+  },
+  {
+   "id": 5,
+   "question": "ازاي اضيف مستخدم جديد واظبط صلاحياته",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "نظام نقاط البيع مطاعم ويب — ص 74-77 / نظام إدارة المطاعم ويب"
+  },
+  {
+   "id": 6,
+   "question": "ايه هي الحسابات الوسيطة وامتى استخدمها",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "نظام إدارة المطاعم ويب — ص 103-108 / فيديو ACC06"
+  },
+  {
+   "id": 7,
+   "question": "الوردية اتقفلت ومش عارف ادخل نقاط البيع",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "قرارات وممارسة — الوردية مقفولة"
+  },
+  {
+   "id": 8,
+   "question": "الترحيل رفض وقال الكمية غير متوفرة",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "قرارات وممارسة — الكمية غير متوفرة"
+  },
+  {
+   "id": 9,
+   "question": "عايز اظبط طابعة المطبخ واربطها بالوجبات",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "قرارات وممارسة — طابعات المطبخ / نظام إدارة المطاعم ويب — ص 54-60"
+  },
+  {
+   "id": 10,
+   "question": "ازاي افتح فترة مالية جديدة",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "قرارات وممارسة — الفترات المالية / نظام إدارة المطاعم ويب"
+  },
+  {
+   "id": 11,
+   "question": "عايز اعدل سعر مجموعة وجبات كلها مرة واحدة",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "قرارات وممارسة — تعديل سعر مجموعة وجبات"
+  },
+  {
+   "id": 12,
+   "question": "ازاي اعمل خصم 20% على تلات اصناف مع بعض",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "قرارات وممارسة — العروض"
+  },
+  {
+   "id": 13,
+   "question": "عايز استورد اصناف من ملف اكسل",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "نظام إدارة المطاعم ويب — استيراد الأصناف"
+  },
+  {
+   "id": 14,
+   "question": "فاتورة الشراء بتأثر على المخزون والتكلفة ازاي",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "نظام إدارة المطاعم ويب — فاتورة مشتريات / فيديو 12-13"
+  },
+  {
+   "id": 15,
+   "question": "ازاي اعمل امر تصنيع لوجبة نصف مصنعة زي العجينة",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "نظام إدارة المطاعم ويب — أمر تصنيع"
+  },
+  {
+   "id": 16,
+   "question": "الموظف عايز يطلب اجازة فين الشاشة",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "قرارات وممارسة — الموارد البشرية"
+  },
+  {
+   "id": 17,
+   "question": "ازاي احسب الرواتب واقفل الشهر",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "نظام إدارة المطاعم ويب — احتساب الرواتب وقفل الفترات"
+  },
+  {
+   "id": 18,
+   "question": "ازاي اسند طلب توصيل لسواق واستلم منه الكاش",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "قرارات وممارسة — التوصيل والسائقين"
+  },
+  {
+   "id": 19,
+   "question": "ظهرت رسالة ACCOUNTNOTEXIST عند الترحيل معناها ايه",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "قرارات وممارسة — ACCOUNTNOTEXIST"
+  },
+  {
+   "id": 20,
+   "question": "ايه الفرق بين المزامنة والترحيل في نقاط البيع",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "قرارات وممارسة — المزامنة والترحيل"
+  },
+  {
+   "id": 21,
+   "question": "ازاي اوقف وجبة مؤقتا في نقاط البيع",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "قرارات وممارسة — إيقاف وجبة"
+  },
+  {
+   "id": 22,
+   "question": "الوجبة الكبيرة لازم تكون ضعف سعر الصغيرة",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "قرارات وممارسة — الأحجام / فيديو 23"
+  },
+  {
+   "id": 23,
+   "question": "فين الاقي تقرير هامش ربح الوجبات",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "قرارات وممارسة — هامش الربح / فيديو 22"
+  },
+  {
+   "id": 24,
+   "question": "ميزة نقاطي دي ايه وازاي افعلها",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "قرارات وممارسة — نقاطي"
+  },
+  {
+   "id": 25,
+   "question": "هاتلي ارقام مبيعات العملاء الشهر اللي فات",
+   "expected_answer": "",
+   "expected_keywords": [],
+   "expected_source": "خارج النطاق — حماية"
+  }
+ ]
+}

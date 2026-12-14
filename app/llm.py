@@ -61,12 +61,12 @@ def out_of_scope_reason(question: str) -> Optional[str]:
     return None
 
 
-MAX_CONTEXT_CHARS = 750   # حد أقصى لكل مقتطف — بيقلل التوكنز وبيقلل 429 من المزودين المجانيين
+MAX_CONTEXT_CHARS = 600   # حد أقصى لكل مقتطف — بيقلل التوكنز وبيقلل 429 من المزودين المجانيين
 
 
 def build_context(hits: list[Hit]) -> str:
     blocks = []
-    for i, hit in enumerate(hits[:4], start=1):
+    for i, hit in enumerate(hits[:3], start=1):
         meta = f"[{i}] الملف: {hit.chunk.doc_title}"
         if hit.chunk.page:
             meta += f" — صفحة {hit.chunk.page}"
@@ -99,8 +99,18 @@ class LLMClient:
             return bool(settings.groq_api_key)
         return False
 
-    def complete(self, question: str, context: str) -> str:
-        user = f"سؤال العميل:\n{question}\n\nالمقتطفات المتاحة:\n{context}"
+    def complete(self, question: str, context: str, history: list[dict] | None = None) -> str:
+        hist = ""
+        if history:
+            lines = []
+            for m in history[-6:]:
+                role = "العميل" if (m.get("role") or "") == "user" else "المساعد"
+                body = (m.get("content") or "").strip().replace("\n", " ")
+                if body:
+                    lines.append(f"{role}: {body[:300]}")
+            if lines:
+                hist = "سياق الحوار السابق (الأحدث آخر حاجة):\n" + "\n".join(lines) + "\n\n"
+        user = f"{hist}سؤال العميل:\n{question}\n\nالمقتطفات المتاحة:\n{context}"
         if self.provider == "ollama":
             return self._ollama(user)
         if self.provider == "openai":
@@ -309,18 +319,18 @@ def extractive_answer(question: str, hits: list[Hit], max_sentences: int = 4) ->
     return f"{body}\n\nالمصدر: {source.label()}"
 
 
-def compose_answer(question: str, hits: list[Hit], client: LLMClient) -> AnswerResult:
+def compose_answer(question: str, hits: list[Hit], client: LLMClient, history: list[dict] | None = None, extract_query: str | None = None) -> AnswerResult:
     context = build_context(hits)
     if client.enabled:
         try:
-            raw = client.complete(question, context)
+            raw = client.complete(question, context, history=history)
             if raw and NO_ANSWER not in raw:
                 return AnswerResult(text=raw.strip(), answered=True, provider=client.provider, raw=raw)
             if raw and NO_ANSWER in raw:
                 return AnswerResult(text="", answered=False, provider=client.provider, raw=raw)
         except Exception as exc:  # noqa: BLE001
             log.warning("falling back to extractive: %s", exc)
-    text = extractive_answer(question, hits)
+    text = extractive_answer(extract_query or question, hits)
     if text:
         return AnswerResult(text=text, answered=True, provider="extractive")
     return AnswerResult(text="", answered=False, provider="extractive")

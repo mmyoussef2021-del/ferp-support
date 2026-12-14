@@ -131,6 +131,77 @@ SYNONYMS: dict[str, list[str]] = {
 }
 
 
+# مفردات العميل (عامية) → مصطلحات الدليل
+import os as _os
+_EXTRA_SYN = {
+    "تصنيع": ["مصنع", "وصفه", "مكونات", "انتاج", "تصنع"],
+    "مصنع": ["تصنيع", "وصفه", "مكونات", "انتاج"],
+    "وصفه": ["مكونات", "تصنيع", "مصنع"],
+    "ربط": ["تكوين", "اضافه", "ضم", "تعريف"],
+    "ربطها": ["ربط", "تكوين"],
+    "مكونات": ["وصفه", "تصنيع"],
+}
+if _os.getenv("SYN_EXT", "1") == "1":
+    SYNONYMS.update(_EXTRA_SYN)
+
+_HOWTO_RE = re.compile(r"إزاي|ازاي|ازاى|إزاى|كيف|أقدر|اقدر|أعمل|اعمل|خطوات|طريقه|طريقة|أضيف|اضيف|أربط|اربط|أقفل|اقفل")
+_STEP_RE = re.compile(r"(?:^|\n)\s*(?:\d+[\.\)\-]|[\u0660-\u0669]+[\.\)])\s")
+_ACTION_WORDS = ("نقر", "ضغط", "اختيا", "ادخال", "إدخال", "افتح", "انتقل", "حدد", "اضف", "أضف", "اذهب", "سجل")
+_FIELD_RE = re.compile(r"يستخدم هذا (?:الحقل|العمود|الخيار)|هذا الحقل|هذا العمود|هذا الخيار")
+_FOLLOWUP = ("يعني", "بتقول", "لسه", "طيب", "كمل", "وضح", "مش فاهم", "قصدك", "ايه ده", "ازاي ده")
+# كلمات حشو في المتابعة بتضلّل البحث (زي «اه انت لسه بتقول») — بتتشال قبل الدمج
+_FILLER = {
+    "اه", "ايه", "إيه", "انت", "أنت", "انا", "أنا", "لسه", "بتقول", "بقول", "طيب", "يعني",
+    "كده", "ده", "دي", "دا", "اي", "أي", "هخص", "يا", "باشا", "معلش", "تمام", "اوكي",
+    "أوكي", "اوك", "ماشي", "خلاص", "بقي", "بقى", "كمان", "تاني", "تاني؟", "؟",
+}
+
+
+def is_howto(query: str) -> bool:
+    return bool(_HOWTO_RE.search(query or ""))
+
+
+def procedural_score(text: str) -> int:
+    """كام إشارة «إجراء» في المقطع: خطوات مرقّمة + أفعال تنفيذ."""
+    steps = len(_STEP_RE.findall(text or ""))
+    actions = sum(1 for w in _ACTION_WORDS if w in (text or ""))
+    return (2 if steps >= 2 else 1 if steps == 1 else 0) + actions
+
+
+def field_desc_count(text: str) -> int:
+    return len(_FIELD_RE.findall(text or ""))
+
+
+def is_followup(question: str) -> bool:
+    low = normalize(question or "")
+    if len(tokens(low)) <= 3:
+        return True
+    return any(m in low for m in _FOLLOWUP)
+
+
+def rewrite_query(question: str, history: list[dict] | None) -> tuple[str, bool]:
+    """لو السؤال متابعة، نضمّه لآخر سؤال *مفيد* للمستخدم (ونتخطى المتابعات القصيرة ورا بعضها)."""
+    if not is_followup(question):
+        return question, False
+    anchors: list[str] = []
+    for m in reversed(history or []):
+        if (m.get("role") or "") != "user":
+            continue
+        q = (m.get("content") or "").strip()
+        if not q or len(tokens(normalize(q))) <= 3 or is_followup(q):
+            continue
+        anchors.append(q)
+        if len(anchors) >= 2:
+            break
+    if not anchors:
+        return question, False
+    frag = " ".join(w for w in (question or "").split() if normalize(w).strip() not in _FILLER)
+    frag = frag.strip()
+    if not frag:
+        return " ".join(reversed(anchors)), True
+    return " ".join(reversed(anchors)) + " " + frag, True
+
+
 def expand_query(tokens_in: list[str]) -> list[tuple[str, float]]:
     """توسيع الاستعلام بالمرادفات: الكلمة الأصلية وزنها 1، والمرادف 0.6."""
     out: dict[str, float] = {}

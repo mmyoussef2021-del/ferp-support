@@ -19,7 +19,17 @@ from pathlib import Path
 from typing import Iterable, Optional
 
 from .config import settings
-from .rag import BM25, Chunk, chunk_pages, expand_query, extract_document, index_tokens
+from .rag import (  # noqa: F401
+    BM25,
+    Chunk,
+    chunk_pages,
+    expand_query,
+    extract_document,
+    field_desc_count,
+    index_tokens,
+    is_howto,
+    procedural_score,
+)
 
 DOC_EXTS = {".pdf", ".docx", ".txt", ".md"}
 
@@ -458,6 +468,7 @@ class KnowledgeIndex:
     # ---------------- البحث
     def search(self, query: str, k: Optional[int] = None) -> list[Hit]:
         k = k or settings.top_k
+        howto = is_howto(query)
         base_tokens = index_tokens(query)
         expanded = expand_query(base_tokens)
         # BM25 بيتشغل على الكلمات الأصلية + المرادفات (المرادفات بتوسّع الاسترجاع)
@@ -503,8 +514,17 @@ class KnowledgeIndex:
             sent_cov = _weighted_sentence_coverage(expanded, chunk.text, idf)
             conf = 0.40 * lexical + 0.22 * cov + 0.38 * sent_cov
             # مكافأة العنوان/القسم بشرط إن المقطع نفسه له صلة
-            if chunk.section and cov >= 0.4:
-                conf = min(1.0, conf + 0.10 * _weighted_coverage(expanded, set(index_tokens(chunk.section)), idf))
+            if chunk.section and cov >= 0.25:
+                conf = min(1.0, conf + 0.18 * _weighted_coverage(expanded, set(index_tokens(chunk.section)), idf))
+            # ترجيح المقاطع الإجرائية في أسئلة «إزاي/أقدر/أعمل»، وتخفيض وصف الحقول
+            if howto and cov >= 0.30 and _PROC_BOOST and len(base_tokens) >= 4:
+                p = procedural_score(chunk.text)
+                if p >= 3:
+                    conf = min(1.0, conf + 0.10)
+                elif p == 2:
+                    conf = min(1.0, conf + 0.05)
+                if field_desc_count(chunk.text) >= 3:
+                    conf = max(0.0, conf - 0.06)
             if chunk.layer == "transcript":
                 conf *= 0.88
             if chunk.layer == "decisions" and cov >= 0.5:
@@ -540,7 +560,22 @@ class KnowledgeIndex:
         }
 
 
+_PROC_BOOST = __import__('os').getenv('PROC_BOOST', '1') == '1'
+
 _SENT_SPLIT_RE = re.compile(r"(?<=[\.\!\?\u061F])\s+|\n+")
+
+
+def _phrase_coverage(q_tokens: list[str], text: str) -> float:
+    """نسبة ثنائيات كلمات السؤال اللي بتظهر جنب بعضها في المقطع (تطابق عبارة)."""
+    if len(q_tokens) < 2:
+        return 0.0
+    doc = index_tokens(text)
+    doc_bigrams = {f"{doc[i]} {doc[i + 1]}" for i in range(len(doc) - 1)}
+    q_bigrams = [f"{q_tokens[i]} {q_tokens[i + 1]}" for i in range(len(q_tokens) - 1)]
+    if not q_bigrams:
+        return 0.0
+    hits = sum(1 for bg in q_bigrams if bg in doc_bigrams)
+    return hits / len(q_bigrams)
 
 
 def _weighted_coverage(expanded: list[tuple[str, float]], doc_tokens: set[str], idf: dict) -> float:

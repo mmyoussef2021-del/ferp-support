@@ -13,10 +13,15 @@ from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
+import logging
+
 from . import db
 from .config import BACKEND_DIR, BASE_DIR, settings
 from .index import DOC_EXTS, KnowledgeIndex
 from .llm import LLMClient, compose_answer, out_of_scope_reason
+from .rag import rewrite_query
+
+log = logging.getLogger(__name__)
 
 FRONTEND_DIR = settings.frontend_dir
 NOT_FOUND_REPLY = (
@@ -117,6 +122,8 @@ def chat(req: ChatRequest, request: Request):
         conversation_id = db.create_conversation(req.channel, client_ip)
 
     question = req.message.strip()
+    # سياق الحوار قبل تسجيل السؤال الحالي (عشان السؤال نفسه ميدخلش في التاريخ)
+    history = db.recent_messages(conversation_id, 6)
     db.log_message(conversation_id, "user", question)
 
     blocked = out_of_scope_reason(question)
@@ -133,7 +140,10 @@ def chat(req: ChatRequest, request: Request):
             provider="guard", latency_ms=latency,
         )
 
-    hits = index.search(question, k=settings.top_k)
+    search_query, was_followup = rewrite_query(question, history)
+    if was_followup:
+        log.info("follow-up rewritten: %s -> %s", question[:60], search_query[:120])
+    hits = index.search(search_query, k=settings.top_k)
     confidence = hits[0].score if hits else 0.0
     # لما موديل لغوي شغال، هو اللي يقرر «مش عندي المعلومة» من المقتطفات، فنخفف عتبة الاسترجاع
     threshold = 0.25 if (state.get("llm") and state["llm"].enabled) else settings.min_confidence
@@ -152,7 +162,7 @@ def chat(req: ChatRequest, request: Request):
             show_support=True, provider="threshold", latency_ms=latency,
         )
 
-    result = compose_answer(question, hits, state["llm"])
+    result = compose_answer(question, hits, state["llm"], history=history, extract_query=search_query)
     latency = int((time.time() - started) * 1000)
     if not result.answered or not result.text:
         mid = db.log_message(

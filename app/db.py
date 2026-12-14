@@ -125,6 +125,19 @@ def log_unanswered(conversation_id: str, question: str, confidence: float) -> No
         conn.commit()
 
 
+def recent_messages(conversation_id: str, limit: int = 6) -> list[dict]:
+    """آخر رسائل المحادثة (الأقدم أولًا) — تُستخدم لسياق الحوار وإعادة صياغة السؤال."""
+    with connect() as conn:
+        conn.row_factory = sqlite3.Row
+        rows = conn.execute(
+            """SELECT role, content FROM messages
+               WHERE conversation_id = ?
+               ORDER BY created_at DESC, rowid DESC LIMIT ?""",
+            (conversation_id, int(limit)),
+        ).fetchall()
+    return [dict(r) for r in reversed(rows)]
+
+
 def log_feedback(message_id: str, value: str, comment: str = "") -> None:
     with connect() as conn:
         conn.execute(
