@@ -27,6 +27,8 @@ SYSTEM_PROMPT = """أنت «مساعد فيرب»، مساعد دعم فني ل�
 5. ممنوع تطلب أو تعرض بيانات عملاء أو فواتير أو أرصدة، وممنوع تنفّذ أو تعد بإي تعديل في النظام أو قاعدة البيانات. لو العميل طلب كده، قول إن ده خارج نطاق المساعد ووجّهه للدعم.
 6. في آخر سطر من الإجابة اكتب: «المصدر: <اسم الملف> — صفحة <رقم>» بالاعتماد على المقتطف اللي جاوبت منه.
 7. متكتبش أي مقدمة زي «بناءً على المقتطفات» — ادخل في الإجابة على طول.
+8. اكتب كل الكلام بالحروف العربية. ممنوع كلمة إنجليزية إلا أسماء الأزرار أو رسائل النظام اللي في الدليل بالحرف (زي Submit أو ACCOUNTNOTEXIST). لو المقتطف فيه مصطلح إنجليزي، اكتبه بالعربي: «inventory» → «المخزون»، «item» → «الصنف»، «invoice» → «الفاتورة».
+9. لو السؤال عن خطوات، رتّبها كخطوات مرقّمة (لحد ٦ خطوات) بدل فقرة طويلة.
 """
 
 OUT_OF_SCOPE_PATTERNS = [
@@ -319,13 +321,45 @@ def extractive_answer(question: str, hits: list[Hit], max_sentences: int = 4) ->
     return f"{body}\n\nالمصدر: {source.label()}"
 
 
+_EN_LEAK = {
+    "inventory": "المخزون", "inventories": "المخزون", "stock": "المخزون",
+    "item": "الصنف", "items": "الأصناف", "product": "المنتج", "products": "المنتجات",
+    "invoice": "الفاتورة", "invoices": "الفواتير", "report": "التقرير", "reports": "التقارير",
+    "customer": "العميل", "customers": "العملاء", "supplier": "المورد", "suppliers": "الموردين",
+    "save": "حفظ", "cancel": "إلغاء", "delete": "حذف", "submit": "حفظ", "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج", "price": "السعر", "total": "الإجمالي", "quantity": "الكمية",
+    "warehouse": "المخزن", "branch": "الفرع", "shift": "الوردية", "order": "الطلب",
+}
+
+
+def _lookup_en(word: str) -> str | None:
+    low = word.lower()
+    if low in _EN_LEAK:
+        return _EN_LEAK[low]
+    for k, v in _EN_LEAK.items():           # كلمة ملزوقة في حرف عربي (زي «للانventory»)
+        if len(low) >= 5 and (low.endswith(k) or low.startswith(k) or k.endswith(low) or k.startswith(low)):
+            return v
+    return None
+
+
+def _deenglish(text: str) -> str:
+    """يشيل الكلمات الإنجليزية اللي الموديل بيسرّبها ويحوّلها لعربي (بيسيب أسماء النظام CAPS)."""
+    def repl(m: re.Match) -> str:
+        prefix, word = m.group(1), m.group(2)
+        if (word.isupper() and len(word) > 2) or word[0].isupper():   # أسماء أزرار/رسائل النظام: ACCOUNTNOTEXIST, FERP, Submit
+            return prefix + word
+        ar = _lookup_en(word)
+        return ar if ar else prefix + word
+    return re.sub(r"([\u0600-\u06FF]{0,5})([A-Za-z]{2,})", repl, text)
+
+
 def compose_answer(question: str, hits: list[Hit], client: LLMClient, history: list[dict] | None = None, extract_query: str | None = None) -> AnswerResult:
     context = build_context(hits)
     if client.enabled:
         try:
             raw = client.complete(question, context, history=history)
             if raw and NO_ANSWER not in raw:
-                return AnswerResult(text=raw.strip(), answered=True, provider=client.provider, raw=raw)
+                return AnswerResult(text=_deenglish(raw.strip()), answered=True, provider=client.provider, raw=raw)
             if raw and NO_ANSWER in raw:
                 return AnswerResult(text="", answered=False, provider=client.provider, raw=raw)
         except Exception as exc:  # noqa: BLE001
