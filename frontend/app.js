@@ -2,6 +2,8 @@
   "use strict";
 
   const API = "";
+  // شات الدعم البشري (tawk.to) — اتفحص إنه بيفتح شات فعلاً
+  const TAWK_URL = "https://tawk.to/chat/6061c9a5067c2605c0bd4bcf/1f1uvncno";
   const state = {
     conversationId: null,
     lastQuestion: "",
