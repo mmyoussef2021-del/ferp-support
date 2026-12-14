@@ -404,3 +404,9 @@ body { overscroll-behavior: none; }
   .status { display: none; }
   .topbar { padding-left: 46px; }
 }
+
+/* صف أزرار الدعم: «كلّم الدعم» + «شات مباشر» */
+.support-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.support-live { text-decoration: none; background: #e9f7ef; border-color: #bfe6cd; color: #1c7c42; }
+.support-live:hover { background: #d8f0e2; }
+.sheet-tawk { margin-bottom: 10px; }

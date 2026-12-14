@@ -99,7 +99,11 @@
     return node;
   }
 
-  function addBotMessage(payload) {
+  // كلمات بتخلي العميل عايز حد من الفريق → نعرض الدعم على طول
+  const SUPPORT_WORDS = /(دعم|الدعم|حد من الفريق|مع حد|فريق فيرب|مش عايز بوت)/;
+
+  function addBotMessage(payload, forceSupport) {
+    const showSupport = !!(payload.show_support || forceSupport);
     const body = stripSourceLine(payload.reply || "");
     const node = document.createElement("div");
     node.className = "msg bot";
@@ -112,10 +116,13 @@
       '<button class="icon-btn" data-fb="up" data-mid="' + payload.message_id + '">مفيد</button>' +
       '<button class="icon-btn" data-fb="down" data-mid="' + payload.message_id + '">مش دقيق</button>' +
       "</div>" +
-      (payload.show_support
-        ? '<div><button class="support-btn" type="button">كلّم الدعم' +
+      (showSupport
+        ? '<div class="support-row">' +
+          '<button class="support-btn" type="button">كلّم الدعم' +
           '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
-          "</button></div>"
+          "</button>" +
+          '<a class="support-btn support-live" href="' + TAWK_URL + '" target="_blank" rel="noopener">شات مباشر</a>' +
+          "</div>"
         : "") +
       "</div>";
 
@@ -174,7 +181,7 @@
       if (!res.ok) throw new Error("http " + res.status);
       const data = await res.json();
       state.conversationId = data.conversation_id;
-      addBotMessage(data);
+      addBotMessage(data, SUPPORT_WORDS.test(text));
       if (data.sources && data.sources.length) {
         /* مصدر أول إجابة ممكن نستخدمه لاحقًا */
       }
