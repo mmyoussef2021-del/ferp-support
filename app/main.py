@@ -9,7 +9,7 @@ from typing import Optional
 
 from fastapi import Depends, FastAPI, File, Form, Header, HTTPException, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse, JSONResponse
+from fastapi.responses import FileResponse, JSONResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
@@ -272,9 +272,18 @@ if FRONTEND_DIR.exists():
     if ferp_dir.exists():
         app.mount("/ferp", StaticFiles(directory=str(ferp_dir), html=True), name="ferp")
 
-    ferp_v2_dir = FRONTEND_DIR / "ferp-v2"
-    if ferp_v2_dir.exists():
-        app.mount("/ferp-v2", StaticFiles(directory=str(ferp_v2_dir), html=True), name="ferp-v2")
+    # المسار القديم للمعاينة بقى هو الموقع الرسمي: أي لينك تحت /ferp-v2 بيتحوّل 301 على /ferp
+    @app.get("/ferp-v2")
+    def ferp_v2_root():
+        return RedirectResponse(url="/ferp/", status_code=301)
+
+    @app.get("/ferp-v2/{rest:path}")
+    def ferp_v2_redirect(rest: str):
+        tail = rest.lstrip("/")
+        target = "/ferp/" + tail
+        if tail and not tail.endswith("/") and "." not in tail.rsplit("/", 1)[-1]:
+            target += "/"
+        return RedirectResponse(url=target, status_code=301)
 
     @app.get("/")
     def root():
