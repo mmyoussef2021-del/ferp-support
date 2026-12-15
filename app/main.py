@@ -169,7 +169,7 @@ def chat(req: ChatRequest, request: Request):
             log.info("query translated (%s): %s -> %s", lang, question[:60], ar_question[:120])
     video_hits = video_catalog.match(ar_question)
     video_sources = [video_catalog.as_source(v) for v in video_hits]
-    video_block = video_catalog.reply_block(video_hits)
+    video_block = video_catalog.reply_block(video_hits, lang=lang)
     # سياق الحوار قبل تسجيل السؤال الحالي (عشان السؤال نفسه ميدخلش في التاريخ)
     history = db.recent_messages(conversation_id, 6)
     db.log_message(conversation_id, "user", question)

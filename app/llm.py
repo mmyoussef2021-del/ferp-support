@@ -117,8 +117,14 @@ class LLMClient:
         lang_line = ""
         if lang and lang != "ar":
             name = LANG_NAMES.get(lang, "English")
-            lang_line = (f"تعليمات اللغة: اكتب الإجابة كاملة باللغة {name} بنفس معلومات الدليل، "
-                         f"ترجمة معنى مش ترجمة حرفية، وبنفس قواعد النص العادي بدون ماركداون.\n\n")
+            lang_line = (
+                f"تعليمات اللغة (لها الأولوية على أي قاعدة تانية فوق): اكتب الإجابة كاملة باللغة {name} فقط.\n"
+                f"- كل الكلام باللغة {name}، وممنوع أي كلمة عربية في الإجابة.\n"
+                f"- أسماء الشاشات والأزرار والمصطلحات اللي في المقتطف انقلها بمعنى قريب باللغة {name} "
+                f"(مثال: «إضافة صنف للمنتج» = Add item to product).\n"
+                f"- سطر المصدر يتكتب كده: Source: <file name> — page <number>.\n"
+                f"- نص عادي بدون ماركداون: بدون ** أو # أو شرطات بداية سطر، والخطوات مرقّمة 1. 2. 3.\n\n"
+            )
         user = f"{lang_line}{hist}سؤال العميل:\n{question}\n\nالمقتطفات المتاحة:\n{context}"
         if self.provider == "ollama":
             return self._ollama(user)
@@ -382,11 +388,16 @@ def compose_answer(question: str, hits: list[Hit], client: LLMClient, history: l
         try:
             raw = client.complete(question, context, history=history, lang=lang)
             if raw and NO_ANSWER not in raw:
-                return AnswerResult(text=_deenglish(raw.strip()), answered=True, provider=client.provider, raw=raw)
+                # التنظيف من الكلمات الإنجليزية خاص بالعربي؛ في اللغات التانية بيخرّب الإجابة
+                text = _deenglish(raw.strip()) if lang == "ar" else raw.strip()
+                return AnswerResult(text=text, answered=True, provider=client.provider, raw=raw)
             if raw and NO_ANSWER in raw:
                 return AnswerResult(text="", answered=False, provider=client.provider, raw=raw)
         except Exception as exc:  # noqa: BLE001
             log.warning("falling back to extractive: %s", exc)
+    # الاستخراج بيرجّع جمل عربية من الدليل، فمينفعش للغات التانية: نسيبها للرد المترجم الجاهز
+    if lang and lang != "ar":
+        return AnswerResult(text="", answered=False, provider="extractive")
     text = extractive_answer(extract_query or question, hits)
     if text:
         return AnswerResult(text=text, answered=True, provider="extractive")

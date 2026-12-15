@@ -223,10 +223,45 @@ def as_source(video: dict) -> dict:
     }
 
 
-def reply_block(matches: list[dict]) -> str:
+BLOCK_HEAD = {
+    "en": "🎬 A video that explains this on the FERP site:",
+    "fr": "🎬 Une vidéo qui explique ce point sur le site FERP :",
+    "tr": "🎬 Bu noktayı anlatan FERP videosu:",
+}
+_I18N_CACHE: dict[str, dict] = {}
+
+
+def _i18n_titles(lang: str) -> dict:
+    """id الفيديو -> (العنوان بلغة الواجهة، رقم الصفحة في نفس اللغة)."""
+    if lang in _I18N_CACHE:
+        return _I18N_CACHE[lang]
+    out: dict = {}
+    try:
+        path = Path(settings.frontend_dir) / "ferp" / "videos_i18n.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        for pos, v in enumerate(data.get(lang) or [], 1):
+            if v.get("id"):
+                out[v["id"]] = (v.get("title") or "", pos)
+    except Exception as exc:  # noqa: BLE001
+        log.warning("videos_i18n.json read failed: %s", exc)
+    _I18N_CACHE[lang] = out
+    return out
+
+
+def reply_block(matches: list[dict], lang: str = "ar") -> str:
     """السطر اللي بيتضاف لآخر الرد."""
     if not matches:
         return ""
+    if lang and lang != "ar":
+        titles = _i18n_titles(lang)
+        lines = ["", BLOCK_HEAD.get(lang, BLOCK_HEAD["en"])]
+        for v in matches:
+            hit = titles.get(v.get("id") or "")
+            if not hit:
+                continue
+            title, pos = hit
+            lines.append(f"• «{title}» — https://ferp-support.onrender.com/ferp/{lang}/videos/video-{pos}/")
+        return "\n".join(lines) if len(lines) > 2 else ""
     lines = ["", "🎬 فيديو يشرح النقطة دي من موقع فيرب:"]
     for v in matches:
         lines.append(f"• «{v.get('title', '')}» — {v.get('url', '')}")
