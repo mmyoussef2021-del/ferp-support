@@ -410,3 +410,19 @@ body { overscroll-behavior: none; }
 .support-live { text-decoration: none; background: #e9f7ef; border-color: #bfe6cd; color: #1c7c42; }
 .support-live:hover { background: #d8f0e2; }
 .sheet-tawk { margin-bottom: 10px; }
+
+/* --------------------------------------------------- link to the FERP site */
+.topbar-actions { display: inline-flex; align-items: center; gap: 10px; }
+.site-link {
+  display: inline-flex;
+  align-items: center;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #141A2E;
+  background: #F38121;
+  padding: 7px 12px;
+  border-radius: 999px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.site-link:hover { background: #e0741a; }

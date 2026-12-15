@@ -258,6 +258,10 @@ def unanswered(limit: int = 20, _: None = Depends(require_admin)):
 if FRONTEND_DIR.exists():
     app.mount("/assets", StaticFiles(directory=str(FRONTEND_DIR)), name="assets")
 
+    ferp_dir = FRONTEND_DIR / "ferp"
+    if ferp_dir.exists():
+        app.mount("/ferp", StaticFiles(directory=str(ferp_dir), html=True), name="ferp")
+
     @app.get("/")
     def root():
         return FileResponse(str(FRONTEND_DIR / "index.html"))
