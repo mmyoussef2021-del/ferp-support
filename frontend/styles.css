@@ -426,3 +426,5 @@ body { overscroll-behavior: none; }
   white-space: nowrap;
 }
 .site-link:hover { background: #e0741a; }
+/* لما المساعد يظهر جوه iframe في موقع فيرب، بنخفي لينك الموقع نفسه */
+.embedded .site-link { display: none; }
