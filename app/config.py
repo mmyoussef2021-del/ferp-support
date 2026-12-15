@@ -70,9 +70,12 @@ class Settings:
         self.vector_weight = _env_float("VECTOR_WEIGHT", 1.0)
 
         # التصميم والدعم
+        self.support_chat_url = _env(
+            "SUPPORT_CHAT_URL", "https://tawk.to/chat/6061c9a5067c2605c0bd4bcf/1f1uvncno"
+        )
         self.support_whatsapp = _env("SUPPORT_WHATSAPP", "201029927423")
         self.support_phone = _env("SUPPORT_PHONE", "+201029927423")
-        self.support_email = _env("SUPPORT_EMAIL", "support@ultimate-solutions.com")
+        self.support_email = _env("SUPPORT_EMAIL", "ferp@ultimate-eg.net")
         self.brand_name = _env("BRAND_NAME", "فيرب")
         self.admin_token = _env("ADMIN_TOKEN", "change-me")
 

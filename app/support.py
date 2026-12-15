@@ -16,7 +16,7 @@ import re
 from .config import settings
 
 # كلمات بتدل إن المحادثة بقت في سياق الدعم (بنستخدمها مع التأكيد)
-CONTEXT_MARKERS = ("wa.me/", "فريق الدعم", "قنوات الدعم", "الدعم الفني")
+CONTEXT_MARKERS = ("wa.me/", "tawk.to/", "فريق الدعم", "قنوات الدعم", "الدعم الفني")
 
 _TARGETS = (
     r"(?:الدعم(?:\s+الفني)?|فريق\s+الدعم|حد\s+بشري|شخص\s+بشري|بني\s+آدم|"
@@ -72,21 +72,26 @@ def in_support_context(history: list[dict]) -> bool:
 
 
 def channels() -> list[tuple[str, str]]:
-    """قنوات الدعم المعتمدة: (الاسم، لينك قابل للضغط)."""
-    out: list[tuple[str, str]] = []
+    """قنوات الدعم المعتمدة بالترتيب: الشات المباشر، الإيميل، واتساب، تليفون."""
+    chat = (getattr(settings, "support_chat_url", "") or "").strip()
+    email = (settings.support_email or "").strip()
     wa = re.sub(r"\D", "", settings.support_whatsapp or "")
+    phone = (settings.support_phone or "").strip()
+    out: list[tuple[str, str]] = []
+    if chat.startswith("http"):
+        out.append(("شات الدعم المباشر", chat))
+    if email:
+        out.append(("إيميل", f"mailto:{email}"))
     if wa:
         out.append(("واتساب", f"https://wa.me/{wa}"))
-    phone = (settings.support_phone or "").strip()
     if phone:
         tel = re.sub(r"[^\d+]", "", phone)
         if tel:
             out.append(("تليفون", f"tel:{tel}"))
-    email = (settings.support_email or "").strip()
-    if email:
-        out.append(("إيميل", f"mailto:{email}"))
     return out
 
+
+_LINK_LABELS = {"شات الدعم المباشر": "افتح الشات", "واتساب": "واتساب فيرب"}
 
 _HEADS = (
     "أكيد — ده فريق الدعم الفني في فيرب، كلّمهم على طول من هنا:",
@@ -108,8 +113,11 @@ def handoff_text(variant: int = 0) -> str:
     v = variant % 3
     lines = [_HEADS[v]]
     for i, (label, url) in enumerate(ch):
-        star = " (الأسرع)" if i == 0 and url.startswith("https://wa.me") else ""
-        lines.append(f"• {label}{star}: {url}")
+        star = " (الأسرع)" if i == 0 else ""
+        shown = _LINK_LABELS.get(label)
+        if not shown:
+            shown = url.split(":", 1)[1] if (url.startswith("mailto:") or url.startswith("tel:")) else label
+        lines.append(f"• {label}{star}: [{shown}]({url})")
     lines.append(_TAILS[v])
     return "\n".join(lines)
 
@@ -119,7 +127,7 @@ def handoff_line() -> str:
     ch = channels()
     if not ch:
         return "ولو تحب حد من الفريق، افتح صفحة «اطلب دعم» من الموقع."
-    return f"ولو تحب فريق الدعم يتابع معاك: {ch[0][0]} {ch[0][1]}"
+    return f"ولو تحب فريق الدعم يتابع معاك: [{ch[0][0]}]({ch[0][1]})"
 
 
 NOT_FOUND_LEAD = "معلش، مش عندي المعلومة دي في دلائل فيرب المتاحة ليّ."

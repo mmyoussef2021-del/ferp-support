@@ -101,4 +101,4 @@ CHAT = {
 }
 
 SUPPORT = [("واتساب", "+20 102 992 7423"), ("هاتف", "+20 102 992 7423"),
-           ("بريد", "support@ultimate-solutions.com")]
+           ("بريد", "ferp@ultimate-eg.net")]

@@ -11,10 +11,11 @@
 
   function esc(s) { return s.replace(/[&<>"']/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]; }); }
   function linkify(t) {
-    return esc(t).replace(/((?:https?:\/\/|tel:|mailto:)[^\s<]+)/g, function (u) {
-      var label = u.replace(/^https?:\/\//, "").replace(/^tel:/, "").replace(/^mailto:/, "");
-      return '<a href="' + u + '" target="_blank" rel="noopener" style="color:var(--accent-ink,#c25a05);font-weight:700">' +
-        label.slice(0, 48) + "</a>";
+    var re = /\[([^\]]{1,80})\]\(((?:https?:\/\/|tel:|mailto:)[^\s)]+)\)|((?:https?:\/\/|tel:|mailto:)[^\s<]+)/g;
+    return esc(t).replace(re, function (m, label, url1, url2) {
+      var u = url1 || url2;
+      var text = label || u.replace(/^https?:\/\//, "").replace(/^tel:/, "").replace(/^mailto:/, "");
+      return '<a href="' + u + '" target="_blank" rel="noopener" style="color:var(--accent-ink,#c25a05);font-weight:700">' + text.slice(0, 60) + '</a>';
     });
   }
   function add(role, html) {
