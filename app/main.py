@@ -16,6 +16,7 @@ from pydantic import BaseModel, Field
 import logging
 
 from . import db
+from . import videos as video_catalog
 from .config import BACKEND_DIR, BASE_DIR, settings
 from .index import DOC_EXTS, KnowledgeIndex
 from .llm import LLMClient, compose_answer, out_of_scope_reason
@@ -122,6 +123,9 @@ def chat(req: ChatRequest, request: Request):
         conversation_id = db.create_conversation(req.channel, client_ip)
 
     question = req.message.strip()
+    video_hits = video_catalog.match(question)
+    video_sources = [video_catalog.as_source(v) for v in video_hits]
+    video_block = video_catalog.reply_block(video_hits)
     # سياق الحوار قبل تسجيل السؤال الحالي (عشان السؤال نفسه ميدخلش في التاريخ)
     history = db.recent_messages(conversation_id, 6)
     db.log_message(conversation_id, "user", question)
@@ -151,38 +155,44 @@ def chat(req: ChatRequest, request: Request):
 
     if confidence < threshold:
         latency = int((time.time() - started) * 1000)
+        reply_text = NOT_FOUND_REPLY + video_block
+        all_sources = sources + video_sources
         mid = db.log_message(
-            conversation_id, "assistant", NOT_FOUND_REPLY, sources=sources,
+            conversation_id, "assistant", reply_text, sources=all_sources,
             confidence=confidence, answered=False, provider="threshold", latency_ms=latency,
         )
         db.log_unanswered(conversation_id, question, confidence)
         return ChatResponse(
-            conversation_id=conversation_id, message_id=mid, reply=NOT_FOUND_REPLY,
-            answered=False, confidence=round(confidence, 3), sources=sources,
+            conversation_id=conversation_id, message_id=mid, reply=reply_text,
+            answered=False, confidence=round(confidence, 3), sources=all_sources,
             show_support=True, provider="threshold", latency_ms=latency,
         )
 
     result = compose_answer(question, hits, state["llm"], history=history, extract_query=search_query)
     latency = int((time.time() - started) * 1000)
     if not result.answered or not result.text:
+        reply_text = NOT_FOUND_REPLY + video_block
+        all_sources = sources + video_sources
         mid = db.log_message(
-            conversation_id, "assistant", NOT_FOUND_REPLY, sources=sources,
+            conversation_id, "assistant", reply_text, sources=all_sources,
             confidence=confidence, answered=False, provider=result.provider, latency_ms=latency,
         )
         db.log_unanswered(conversation_id, question, confidence)
         return ChatResponse(
-            conversation_id=conversation_id, message_id=mid, reply=NOT_FOUND_REPLY,
-            answered=False, confidence=round(confidence, 3), sources=sources,
+            conversation_id=conversation_id, message_id=mid, reply=reply_text,
+            answered=False, confidence=round(confidence, 3), sources=all_sources,
             show_support=True, provider=result.provider, latency_ms=latency,
         )
 
+    reply_text = result.text + video_block
+    all_sources = sources + video_sources
     mid = db.log_message(
-        conversation_id, "assistant", result.text, sources=sources, confidence=confidence,
+        conversation_id, "assistant", reply_text, sources=all_sources, confidence=confidence,
         answered=True, provider=result.provider, latency_ms=latency,
     )
     return ChatResponse(
-        conversation_id=conversation_id, message_id=mid, reply=result.text,
-        answered=True, confidence=round(confidence, 3), sources=sources,
+        conversation_id=conversation_id, message_id=mid, reply=reply_text,
+        answered=True, confidence=round(confidence, 3), sources=all_sources,
         show_support=False, provider=result.provider, latency_ms=latency,
     )
 

@@ -57,6 +57,13 @@
       .replace(/"/g, "&quot;");
   }
 
+  // اللينكات اللي بتيجي في الرد (زي لينكات فيديوهات الموقع) تتفتح على طول
+  function linkify(html) {
+    return String(html).replace(/(https?:\/\/[^\s<]+)/g, function (url) {
+      return '<a href="' + url + '" target="_blank" rel="noopener">' + url + "</a>";
+    });
+  }
+
   // شيل سطر «المصدر: ...» من نص الإجابة، لأن المصادر بتظهر كشرائح تحت الفقاعة
   function stripSourceLine(text) {
     return String(text)
@@ -112,7 +119,7 @@
     node.innerHTML =
       BOT_AVATAR +
       '<div class="bubble">' +
-      escapeHtml(body).replace(/\n/g, "<br>") +
+      linkify(escapeHtml(body)).replace(/\n/g, "<br>") +
       "" +  // شرائح المصادر اتشالت من الواجهة بقرار محمد (المصادر لسه في الـAPI واللوج)
       '<div class="msg-actions">' +
       '<button class="icon-btn" data-fb="up" data-mid="' + payload.message_id + '">مفيد</button>' +

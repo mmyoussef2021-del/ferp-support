@@ -428,3 +428,7 @@ body { overscroll-behavior: none; }
 .site-link:hover { background: #e0741a; }
 /* لما المساعد يظهر جوه iframe في موقع فيرب، بنخفي لينك الموقع نفسه */
 .embedded .site-link { display: none; }
+
+/* لينكات جوه رد المساعد (زي لينكات فيديوهات موقع فيرب) */
+.bubble a { color: #d9690f; text-decoration: underline; overflow-wrap: anywhere; word-break: break-word; }
+.bubble a:hover { color: #b4550a; }
