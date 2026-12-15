@@ -1,5 +1,7 @@
 # -*- coding: utf-8 -*-
-"""يبني موقع فيرب (متعدد الصفحات) في frontend/ferp.
+"""مهجور — البيلد الرسمي بقى scripts/build_i18n.py (أربع لغات تحت /ferp/{ar,en,fr,tr}).
+
+يبني موقع فيرب (متعدد الصفحات) في frontend/ferp.
 
 إضافة فيديو جديد:
   1) ضيفه في frontend/ferp/videos.json (id, title, section, url, keywords) - الـ id هو Drive file id.

@@ -20,7 +20,7 @@ from . import support as support_flow
 from . import videos as video_catalog
 from .config import BACKEND_DIR, BASE_DIR, settings
 from .index import DOC_EXTS, KnowledgeIndex
-from .llm import LLMClient, compose_answer, out_of_scope_reason
+from .llm import LLMClient, compose_answer, out_of_scope_reason, translate_query
 from .rag import rewrite_query
 
 log = logging.getLogger(__name__)
@@ -80,6 +80,7 @@ class ChatRequest(BaseModel):
     message: str = Field(..., min_length=1, max_length=2000)
     conversation_id: Optional[str] = None
     channel: str = "web"
+    lang: str = "ar"  # لغة واجهة الموقع: ar / en / fr / tr — الافتراضي عربي (توافق للخلف)
 
 
 class ChatResponse(BaseModel):
@@ -107,6 +108,43 @@ def health():
     }
 
 
+LANGS = ("ar", "en", "fr", "tr")
+LANG_TEXT = {
+    "en": {
+        "not_found": "I could not find a confirmed answer to that in the FERP guides.",
+        "handoff": "Sure — the support team can follow up with you.",
+        "guard": "That question is outside what I can answer from the FERP guides.",
+        "support": "Support chat: {chat}\nEmail: ferp@ultimate-eg.net\nWhatsApp / phone: +20 102 992 7423",
+    },
+    "fr": {
+        "not_found": "Je n'ai pas trouvé de réponse confirmée dans les guides FERP.",
+        "handoff": "Bien sûr — l'équipe support peut vous suivre.",
+        "guard": "Cette question sort de ce que je peux traiter à partir des guides FERP.",
+        "support": "Chat support : {chat}\nE-mail : ferp@ultimate-eg.net\nWhatsApp / téléphone : +20 102 992 7423",
+    },
+    "tr": {
+        "not_found": "FERP rehberlerinde bu soruya kesin bir yanıt bulamadım.",
+        "handoff": "Elbette — destek ekibi sizinle ilgilenebilir.",
+        "guard": "Bu soru FERP rehberlerinden yanıtlayabileceğim alanın dışında.",
+        "support": "Destek sohbeti: {chat}\nE-posta: ferp@ultimate-eg.net\nWhatsApp / telefon: +20 102 992 7423",
+    },
+}
+
+
+def _lang(value: str | None) -> str:
+    code = (value or "ar").strip().lower()[:2]
+    return code if code in LANGS else "ar"
+
+
+def _lang_reply(lang: str, kind: str) -> str | None:
+    """نص جاهز بلغة الواجهة للردود اللي مش من الدليل (تحويل/تعذر/خارج النطاق)."""
+    table = LANG_TEXT.get(lang)
+    if not table:
+        return None
+    chat = settings.support_chat_url
+    return "\n".join([table[kind], table["support"].format(chat=chat)])
+
+
 @app.post("/api/chat", response_model=ChatResponse)
 def chat(req: ChatRequest, request: Request):
     started = time.time()
@@ -114,13 +152,22 @@ def chat(req: ChatRequest, request: Request):
     if _rate_limited(client_ip):
         raise HTTPException(status_code=429, detail="طلبات كتير في وقت قصير، جرّب بعد دقيقة.")
 
+    lang = _lang(req.lang)
     index = _index()
     conversation_id = req.conversation_id or db.create_conversation(req.channel, client_ip)
     if not db.conversation_exists(conversation_id):
         conversation_id = db.create_conversation(req.channel, client_ip)
 
     question = req.message.strip()
-    video_hits = video_catalog.match(question)
+    # الدليل والفهرس عربيين: السؤال غير العربي بيترجم للعربية قبل البحث ومطابقة الفيديوهات،
+    # والإجابة نفسها بتتكتب بلغة الواجهة (lang).
+    ar_question = question
+    if lang != "ar":
+        translated = translate_query(question, state.get("llm"))
+        if translated:
+            ar_question = translated
+            log.info("query translated (%s): %s -> %s", lang, question[:60], ar_question[:120])
+    video_hits = video_catalog.match(ar_question)
     video_sources = [video_catalog.as_source(v) for v in video_hits]
     video_block = video_catalog.reply_block(video_hits)
     # سياق الحوار قبل تسجيل السؤال الحالي (عشان السؤال نفسه ميدخلش في التاريخ)
@@ -133,7 +180,7 @@ def chat(req: ChatRequest, request: Request):
         wants_human or support_flow.in_support_context(history)
     )
     if wants_human or confirms_handoff:
-        reply_text = support_flow.ensure_new(support_flow.handoff_text(0), history)
+        reply_text = _lang_reply(lang, "handoff") or support_flow.ensure_new(support_flow.handoff_text(0), history)
         latency = int((time.time() - started) * 1000)
         mid = db.log_message(
             conversation_id, "assistant", reply_text, sources=[], confidence=1.0,
@@ -147,7 +194,7 @@ def chat(req: ChatRequest, request: Request):
 
     blocked = out_of_scope_reason(question)
     if blocked:
-        blocked = support_flow.ensure_new(blocked, history)
+        blocked = _lang_reply(lang, "guard") or support_flow.ensure_new(blocked, history)
         latency = int((time.time() - started) * 1000)
         mid = db.log_message(
             conversation_id, "assistant", blocked, sources=[], confidence=0.0,
@@ -160,7 +207,10 @@ def chat(req: ChatRequest, request: Request):
             provider="guard", latency_ms=latency,
         )
 
-    search_query, was_followup = rewrite_query(question, history)
+    if lang != "ar":
+        search_query, was_followup = ar_question, False
+    else:
+        search_query, was_followup = rewrite_query(question, history)
     if was_followup:
         log.info("follow-up rewritten: %s -> %s", question[:60], search_query[:120])
     hits = index.search(search_query, k=settings.top_k)
@@ -171,7 +221,7 @@ def chat(req: ChatRequest, request: Request):
 
     if confidence < threshold:
         latency = int((time.time() - started) * 1000)
-        reply_text = support_flow.ensure_new(support_flow.fallback_reply(video_block), history)
+        reply_text = _lang_reply(lang, "not_found") or support_flow.ensure_new(support_flow.fallback_reply(video_block), history)
         all_sources = sources + video_sources
         mid = db.log_message(
             conversation_id, "assistant", reply_text, sources=all_sources,
@@ -184,10 +234,10 @@ def chat(req: ChatRequest, request: Request):
             show_support=True, provider="threshold", latency_ms=latency,
         )
 
-    result = compose_answer(question, hits, state["llm"], history=history, extract_query=search_query)
+    result = compose_answer(question, hits, state["llm"], history=history, extract_query=search_query, lang=lang)
     latency = int((time.time() - started) * 1000)
     if not result.answered or not result.text:
-        reply_text = support_flow.ensure_new(support_flow.fallback_reply(video_block), history)
+        reply_text = _lang_reply(lang, "not_found") or support_flow.ensure_new(support_flow.fallback_reply(video_block), history)
         all_sources = sources + video_sources
         mid = db.log_message(
             conversation_id, "assistant", reply_text, sources=all_sources,
@@ -286,17 +336,38 @@ if FRONTEND_DIR.exists():
 
     ferp_dir = FRONTEND_DIR / "ferp"
     if ferp_dir.exists():
-        app.mount("/ferp", StaticFiles(directory=str(ferp_dir), html=True), name="ferp")
+        # الجذر /ferp/ بيودّي على النسخة العربية
+        @app.get("/ferp")
+        @app.get("/ferp/")
+        def ferp_root():
+            return RedirectResponse(url="/ferp/ar/", status_code=301)
 
-    # المسار القديم للمعاينة بقى هو الموقع الرسمي: أي لينك تحت /ferp-v2 بيتحوّل 301 على /ferp
+        # كل لغة على مسارها: /ferp/ar/ و /ferp/en/ و /ferp/fr/ و /ferp/tr/
+        for _code in LANGS:
+            _dir = ferp_dir / _code
+            if _dir.exists():
+                app.mount(f"/ferp/{_code}", StaticFiles(directory=str(_dir), html=True), name=f"ferp-{_code}")
+
+        # أي لينك قديم تحت /ferp/ (من قبل تعدد اللغات) → 301 على المقابل العربي
+        @app.get("/ferp/{rest:path}")
+        def ferp_legacy(rest: str):
+            tail = rest.lstrip("/")
+            if tail.split("/", 1)[0] in LANGS:
+                raise HTTPException(status_code=404)
+            target = "/ferp/ar/" + tail
+            if tail and not tail.endswith("/") and "." not in tail.rsplit("/", 1)[-1]:
+                target += "/"
+            return RedirectResponse(url=target, status_code=301)
+
+    # المسار القديم للمعاينة (ferp-v2) بقى بيودّي مباشرة على النسخة العربية
     @app.get("/ferp-v2")
     def ferp_v2_root():
-        return RedirectResponse(url="/ferp/", status_code=301)
+        return RedirectResponse(url="/ferp/ar/", status_code=301)
 
     @app.get("/ferp-v2/{rest:path}")
     def ferp_v2_redirect(rest: str):
         tail = rest.lstrip("/")
-        target = "/ferp/" + tail
+        target = "/ferp/ar/" + tail
         if tail and not tail.endswith("/") and "." not in tail.rsplit("/", 1)[-1]:
             target += "/"
         return RedirectResponse(url=target, status_code=301)

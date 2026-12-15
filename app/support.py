@@ -45,12 +45,21 @@ _PAIRS = re.compile(
 )
 
 
+_EXPLICIT_I18N = re.compile(
+    r"\b(human|real person|live agent|contact support|reach support|speak to support|talk to support|"
+    r"talk to (a )?(human|person|someone)|need (some )?help from (a )?person|"
+    r"parler (à|a) (un )?(humain|quelqu'un|conseiller)|contacter le support|assistance humaine|"
+    r"canl[ıi] destek|bir yetkili|temsilci|insan ile|destek ekibi)\b",
+    re.IGNORECASE,
+)
+
+
 def is_support_request(text: str) -> bool:
     """هل الرسالة طلب دعم/تواصل مع حد بشري (يتحوّل فورًا)؟"""
     q = (text or "").strip()
     if not q:
         return False
-    if _EXPLICIT.search(q):
+    if _EXPLICIT.search(q) or _EXPLICIT_I18N.search(q):
         return True
     return bool(_PAIRS.search(q))
 

@@ -16,6 +16,8 @@ from .rag import expand_query, index_tokens, split_sentences
 NO_ANSWER = "NO_ANSWER"
 log = logging.getLogger("ferp.llm")
 
+LANG_NAMES = {"ar": "العربية", "en": "English", "fr": "français", "tr": "Türkçe"}
+
 SYSTEM_PROMPT = """أنت «مساعد فيرب»، مساعد دعم فني لنظام FERP (نظام إدارة المطاعم ونقاط البيع من الحلول النهائية).
 شغلك الوحيد: ترد على استفسارات العملاء عن طريقة استخدام النظام، من المقتطفات اللي هتوصلك.
 
@@ -101,7 +103,7 @@ class LLMClient:
             return bool(settings.groq_api_key)
         return False
 
-    def complete(self, question: str, context: str, history: list[dict] | None = None) -> str:
+    def complete(self, question: str, context: str, history: list[dict] | None = None, lang: str = "ar") -> str:
         hist = ""
         if history:
             lines = []
@@ -112,7 +114,12 @@ class LLMClient:
                     lines.append(f"{role}: {body[:300]}")
             if lines:
                 hist = "سياق الحوار السابق (الأحدث آخر حاجة):\n" + "\n".join(lines) + "\n\n"
-        user = f"{hist}سؤال العميل:\n{question}\n\nالمقتطفات المتاحة:\n{context}"
+        lang_line = ""
+        if lang and lang != "ar":
+            name = LANG_NAMES.get(lang, "English")
+            lang_line = (f"تعليمات اللغة: اكتب الإجابة كاملة باللغة {name} بنفس معلومات الدليل، "
+                         f"ترجمة معنى مش ترجمة حرفية، وبنفس قواعد النص العادي بدون ماركداون.\n\n")
+        user = f"{lang_line}{hist}سؤال العميل:\n{question}\n\nالمقتطفات المتاحة:\n{context}"
         if self.provider == "ollama":
             return self._ollama(user)
         if self.provider == "openai":
@@ -125,13 +132,29 @@ class LLMClient:
             return self._openai_compatible(user, settings.groq_base_url, settings.groq_api_key, "llama-3.3-70b-versatile")
         raise RuntimeError("no llm provider")
 
-    def _ollama(self, user: str) -> str:
+    def complete_raw(self, system: str, user: str) -> str:
+        """استدعاء الموديل برسائل نظام مخصصة (تُستخدم لترجمة السؤال قبل البحث)."""
+        if self.provider == "ollama":
+            return self._ollama(user, system)
+        if self.provider == "openai":
+            return self._openai(user, system)
+        if self.provider == "anthropic":
+            return self._anthropic(user, system)
+        if self.provider == "gemini":
+            return self._gemini(user, system)
+        if self.provider == "groq":
+            return self._openai_compatible(
+                user, settings.groq_base_url, settings.groq_api_key, "llama-3.3-70b-versatile", system
+            )
+        raise RuntimeError("no llm provider")
+
+    def _ollama(self, user: str, system: str = SYSTEM_PROMPT) -> str:
         payload = {
             "model": settings.llm_model or "qwen2.5:3b",
             "stream": False,
             "options": {"temperature": settings.llm_temperature},
             "messages": [
-                {"role": "system", "content": SYSTEM_PROMPT},
+                {"role": "system", "content": system},
                 {"role": "user", "content": user},
             ],
         }
@@ -140,12 +163,12 @@ class LLMClient:
             r.raise_for_status()
             return (r.json().get("message") or {}).get("content", "").strip()
 
-    def _openai(self, user: str) -> str:
+    def _openai(self, user: str, system: str = SYSTEM_PROMPT) -> str:
         payload = {
             "model": settings.llm_model or "gpt-4o-mini",
             "temperature": settings.llm_temperature,
             "messages": [
-                {"role": "system", "content": SYSTEM_PROMPT},
+                {"role": "system", "content": system},
                 {"role": "user", "content": user},
             ],
         }
@@ -155,12 +178,12 @@ class LLMClient:
             r.raise_for_status()
             return r.json()["choices"][0]["message"]["content"].strip()
 
-    def _anthropic(self, user: str) -> str:
+    def _anthropic(self, user: str, system: str = SYSTEM_PROMPT) -> str:
         payload = {
             "model": settings.llm_model or "claude-3-5-haiku-latest",
             "max_tokens": 700,
             "temperature": settings.llm_temperature,
-            "system": SYSTEM_PROMPT,
+            "system": system,
             "messages": [{"role": "user", "content": user}],
         }
         headers = {
@@ -174,14 +197,14 @@ class LLMClient:
             return "".join(p.get("text", "") for p in parts).strip()
 
 
-    def _openai_compatible(self, user: str, base_url: str, api_key: str, default_model: str) -> str:
+    def _openai_compatible(self, user: str, base_url: str, api_key: str, default_model: str, system: str = SYSTEM_PROMPT) -> str:
         """Groq (وأي API متوافق مع OpenAI)."""
         payload = {
             "model": settings.llm_model or default_model,
             "temperature": settings.llm_temperature,
             "max_tokens": 800,
             "messages": [
-                {"role": "system", "content": SYSTEM_PROMPT},
+                {"role": "system", "content": system},
                 {"role": "user", "content": user},
             ],
         }
@@ -201,10 +224,10 @@ class LLMClient:
                 time.sleep(1.2 * (attempt + 1))
         raise last_exc or RuntimeError("llm failed")
 
-    def _gemini(self, user: str) -> str:
+    def _gemini(self, user: str, system: str = SYSTEM_PROMPT) -> str:
         model = settings.llm_model or "gemini-2.0-flash"
         payload = {
-            "system_instruction": {"parts": [{"text": SYSTEM_PROMPT}]},
+            "system_instruction": {"parts": [{"text": system}]},
             "contents": [{"role": "user", "parts": [{"text": user}]}],
             "generationConfig": {"temperature": settings.llm_temperature, "maxOutputTokens": 800},
         }
@@ -353,11 +376,11 @@ def _deenglish(text: str) -> str:
     return re.sub(r"([\u0600-\u06FF]{0,5})([A-Za-z]{2,})", repl, text)
 
 
-def compose_answer(question: str, hits: list[Hit], client: LLMClient, history: list[dict] | None = None, extract_query: str | None = None) -> AnswerResult:
+def compose_answer(question: str, hits: list[Hit], client: LLMClient, history: list[dict] | None = None, extract_query: str | None = None, lang: str = "ar") -> AnswerResult:
     context = build_context(hits)
     if client.enabled:
         try:
-            raw = client.complete(question, context, history=history)
+            raw = client.complete(question, context, history=history, lang=lang)
             if raw and NO_ANSWER not in raw:
                 return AnswerResult(text=_deenglish(raw.strip()), answered=True, provider=client.provider, raw=raw)
             if raw and NO_ANSWER in raw:
@@ -368,3 +391,26 @@ def compose_answer(question: str, hits: list[Hit], client: LLMClient, history: l
     if text:
         return AnswerResult(text=text, answered=True, provider="extractive")
     return AnswerResult(text="", answered=False, provider="extractive")
+
+TRANSLATE_SYSTEM = """أنت مترجم تقني. مهمتك: ترجمة سؤال العميل إلى العربية المصرية المبسطة اللي مكتوب بيها دليل فيرب.
+قواعد: اكتب الترجمة بس، من غير أي مقدمة أو شرح أو علامات اقتباس. سيب أسماء الأزرار والشاشات زي ما هي.
+لو السؤال عربي أصلاً، اكتبه زي ما هو."""
+
+
+def translate_query(question: str, client: "LLMClient | None") -> Optional[str]:
+    """ترجمة سؤال غير عربي للعربية قبل البحث، لأن الدليل والفهرس عربيين بالكامل."""
+    if not question or client is None or not client.enabled:
+        return None
+    try:
+        raw = client.complete_raw(TRANSLATE_SYSTEM, question.strip())
+    except Exception as exc:  # الموديل وقع أو المفتاح مش شغال: نكمل بالسؤال الأصلي
+        log.warning("query translate failed: %s", exc)
+        return None
+    text = (raw or "").strip().strip('"«»').strip()
+    if not text:
+        return None
+    text = text.splitlines()[0].strip()
+    if not text or len(text) > 400 or not re.search(r"[\u0600-\u06FF]", text):
+        return None
+    return text
+

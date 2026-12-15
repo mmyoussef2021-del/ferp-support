@@ -1,0 +1,3552 @@
+{
+ "ar": [
+  {
+   "id": "1Sd6Oyqq0cAjRyjdErda9NYYIofB_WR_I",
+   "num": "٢٢",
+   "title": "تكلفة وجبة من وصفتها",
+   "section": "التكلفة والتسعير",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "التكلفه",
+    "تكلفه",
+    "والتسعير",
+    "وجبه",
+    "وصفتها"
+   ]
+  },
+  {
+   "id": "1xk5SLtWI1R8zrDTaWJ-gKPELChLDGgyb",
+   "num": "٢٣",
+   "title": "الحجم الكبير ليس ضعف الصغير",
+   "section": "التكلفة والتسعير",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "التكلفه",
+    "الحجم",
+    "الصغير",
+    "الكبير",
+    "ضعف",
+    "ليس",
+    "والتسعير"
+   ]
+  },
+  {
+   "id": "1aejEtZAhjQp_6PYo9ibBJEvlw9jYOkDU",
+   "num": "٢٤",
+   "title": "كومبو بأطباق جانبية",
+   "section": "التكلفة والتسعير",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "التكلفه",
+    "باطباق",
+    "جانبيه",
+    "كومبو",
+    "والتسعير"
+   ]
+  },
+  {
+   "id": "1u_tgwIQ6Ea6RVXhwU--wmmYLz0-S7jMp",
+   "num": "٢٥",
+   "title": "طرق التحضير كطبق جانبي",
+   "section": "التكلفة والتسعير",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "التحضير",
+    "التكلفه",
+    "جانبي",
+    "طرق",
+    "كطبق",
+    "والتسعير"
+   ]
+  },
+  {
+   "id": "1O9tqAg7j34AIt_qrWY06yMmT6CjKblVy",
+   "num": "٢٨",
+   "title": "أسعار الصالة وكبار الزوار والعام",
+   "section": "التكلفة والتسعير",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "اسعار",
+    "التكلفه",
+    "الزوار",
+    "الصاله",
+    "والتسعير",
+    "والعام",
+    "وكبار"
+   ]
+  },
+  {
+   "id": "1IuAfmEhUtQ3MC-AxhlvzEkCpd9zArdh7",
+   "num": "٢٩",
+   "title": "عرض على وجبة مع التحقق من الهامش",
+   "section": "التكلفة والتسعير",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "التحقق",
+    "التكلفه",
+    "الهامش",
+    "عرض",
+    "علي",
+    "والتسعير",
+    "وجبه"
+   ]
+  },
+  {
+   "id": "1pft2L6xPZDBoKbT5UgEcmPf3vavE_yYi",
+   "num": "٣١",
+   "title": "خصم عملاء لمجموعة محددة",
+   "section": "التكلفة والتسعير",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "التكلفه",
+    "خصم",
+    "عملاء",
+    "لمجموعه",
+    "محدده",
+    "والتسعير"
+   ]
+  },
+  {
+   "id": "1CW-cbY3k9ygx4gzfmwf6lZCcqqiqYz8B",
+   "num": "٣٢",
+   "title": "إضافات الوجبة بمجموعة الخيارات",
+   "section": "التكلفة والتسعير",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "اضافات",
+    "التكلفه",
+    "الخيارات",
+    "الوجبه",
+    "بمجموعه",
+    "والتسعير"
+   ]
+  },
+  {
+   "id": "12mbgaAezpsYdKLJ1rgYW9Z0sEYNZ8pf_",
+   "num": "٣٣",
+   "title": "حد أدنى لسعر الطلب في موسم",
+   "section": "التكلفة والتسعير",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "ادني",
+    "التكلفه",
+    "الطلب",
+    "حد",
+    "لسعر",
+    "موسم",
+    "والتسعير"
+   ]
+  },
+  {
+   "id": "1nMN6hLGSxvFw2GuurTpfPXQMkt1iUZ68",
+   "num": "ACC01",
+   "title": "الدليل المحاسبي",
+   "section": "الحسابات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الحسابات",
+    "الدليل",
+    "المحاسبي"
+   ]
+  },
+  {
+   "id": "1_9mPzJTQphrijf8b9vYBBwYgD7JRQK6n",
+   "num": "ACC02",
+   "title": "الأرصدة الافتتاحية",
+   "section": "الحسابات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الارصده",
+    "الافتتاحيه",
+    "الحسابات"
+   ]
+  },
+  {
+   "id": "1v1P_ZIDLWi5OqDRM6wbXDr0JWKmqy_4h",
+   "num": "ACC03",
+   "title": "سند قبض وسند صرف",
+   "section": "الحسابات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الحسابات",
+    "سند",
+    "صرف",
+    "قبض",
+    "وسند"
+   ]
+  },
+  {
+   "id": "1fUQiQCeFVxLHTj8LmKstAjHheOz9HIrh",
+   "num": "ACC04",
+   "title": "البنوك والصناديق",
+   "section": "الحسابات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "البنوك",
+    "الحسابات",
+    "والصناديق"
+   ]
+  },
+  {
+   "id": "1N0ypv4ZFMTxSGvz8IyvipmFYqj4RZgtj",
+   "num": "ACC05",
+   "title": "العملات",
+   "section": "الحسابات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الحسابات",
+    "العملات"
+   ]
+  },
+  {
+   "id": "1PEVDAT6xucyLSKFCO0n8YnQ8EViG52KW",
+   "num": "ACC06",
+   "title": "الحسابات الوسيطة",
+   "section": "الحسابات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الحسابات",
+    "الوسيطه"
+   ]
+  },
+  {
+   "id": "1mzz2D8meIhTlZIFRjH2WYnFMu-Q2MvFX",
+   "num": "ACC07",
+   "title": "القيود اليومية",
+   "section": "الحسابات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الحسابات",
+    "القيود",
+    "اليوميه"
+   ]
+  },
+  {
+   "id": "1dGy6Cn4S2_xII6NwzMe8yFalA9UCzoa9",
+   "num": "ACC08",
+   "title": "الكشوفات والتقارير",
+   "section": "الحسابات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الحسابات",
+    "الكشوفات",
+    "والتقارير"
+   ]
+  },
+  {
+   "id": "1vvXAN2D28_1yTWCjBAMt_yQn0mpjjbRX",
+   "num": "ACC09",
+   "title": "وثائق وصلت لتاريخ الاستحقاق",
+   "section": "الحسابات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الاستحقاق",
+    "الحسابات",
+    "لتاريخ",
+    "وثايق",
+    "وصلت"
+   ]
+  },
+  {
+   "id": "1JVofaYpIPBtGcn3U4zQFArCg4o_L2DB_",
+   "num": "١٩",
+   "title": "المخزون الحي وأثر بيع واحد",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الحي",
+    "الكاشير",
+    "المخزون",
+    "بيع",
+    "واثر",
+    "واحد",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1qTp3dNlTnbzvJ0Mkvy5lQgbpVYuwh_qg",
+   "num": "٣٦",
+   "title": "تقرير الإقفال اليومي",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الاقفال",
+    "الكاشير",
+    "اليومي",
+    "تقرير",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1GYS4eqd6NyJjTUwrs9wn4N-_AmV5AnNG",
+   "num": "٣٧",
+   "title": "إلغاء الطلبات وتقرير الإلغاءات",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الالغاءات",
+    "الطلبات",
+    "الغاء",
+    "الكاشير",
+    "والرقابه",
+    "والمبيعات",
+    "وتقرير"
+   ]
+  },
+  {
+   "id": "1VDY107YoTTj_7FwfnB9Sv4R5I79-RZRQ",
+   "num": "٣٨",
+   "title": "التقارير الرقابية",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "التقارير",
+    "الرقابيه",
+    "الكاشير",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1Dla_VNTVWRSD83t81UAPZ7m49dEpzewg",
+   "num": "40",
+   "title": "مردود المبيعات من نقطة البيع",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "البيع",
+    "الكاشير",
+    "المبيعات",
+    "مردود",
+    "نقطه",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "15SYz9sExGV1j57SO5FMR8Nw6Jfi-crcz",
+   "num": "٤٢",
+   "title": "البيع الآجل وسند القبض",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الاجل",
+    "البيع",
+    "القبض",
+    "الكاشير",
+    "والرقابه",
+    "والمبيعات",
+    "وسند"
+   ]
+  },
+  {
+   "id": "17ksJNE5xiC1I1PpbKBMU3m30rscOqFGP",
+   "num": "٤٣",
+   "title": "طلب تأمين على مواد ومردود التأمين",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "التامين",
+    "الكاشير",
+    "تامين",
+    "طلب",
+    "علي",
+    "مواد",
+    "والرقابه",
+    "والمبيعات",
+    "ومردود"
+   ]
+  },
+  {
+   "id": "1X-ThHGXT600K-xLMcddHhBD7NbNnEvk9",
+   "num": "٤٤",
+   "title": "مصروف نثرية وسند صرف نقدي",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الكاشير",
+    "صرف",
+    "مصروف",
+    "نثريه",
+    "نقدي",
+    "والرقابه",
+    "والمبيعات",
+    "وسند"
+   ]
+  },
+  {
+   "id": "1h2XmZPbV6RjDTnpH5unb4ZI_W9vVObfQ",
+   "num": "٤٥",
+   "title": "طلب مسبق بدفعة مقدمة",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الكاشير",
+    "بدفعه",
+    "طلب",
+    "مسبق",
+    "مقدمه",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1r02WU_FxeWI4CyAi8YxX4CkzU4ICmfr1",
+   "num": "٤٦",
+   "title": "لوحة المبيعات اليومية",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الكاشير",
+    "المبيعات",
+    "اليوميه",
+    "لوحه",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1nZWIwTwNCltrvxbR3pg1jsApORCwpjRd",
+   "num": "٤٧",
+   "title": "ساعات الذروة",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الذروه",
+    "الكاشير",
+    "ساعات",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1iGl1IfbjrNW3Fjz1oXa3t9hpA7tZCzOZ",
+   "num": "٤٨",
+   "title": "المبيعات المستهدفة لوجبة",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الكاشير",
+    "المبيعات",
+    "المستهدفه",
+    "لوجبه",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1YgtHAu2RNq_wkzN-Xfzo9MyDB5AyP83J",
+   "num": "٥٠",
+   "title": "شاشة المطبخ وتجهيز الطلبات",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الطلبات",
+    "الكاشير",
+    "المطبخ",
+    "شاشه",
+    "والرقابه",
+    "والمبيعات",
+    "وتجهيز"
+   ]
+  },
+  {
+   "id": "1DI2MKopUWbPt_KnED9LS_4BUWNqLioju",
+   "num": "٥١",
+   "title": "الصالات والطاولات وإلزام الكابتن",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الصالات",
+    "الكابتن",
+    "الكاشير",
+    "والرقابه",
+    "والزام",
+    "والطاولات",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1WEDsyBNwobM4t-X28ZHHIEVFqi8cY-f3",
+   "num": "٥٣",
+   "title": "سعر التوصيل حسب المنطقة",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "التوصيل",
+    "الكاشير",
+    "المنطقه",
+    "حسب",
+    "سعر",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1E_0oWMxqqunxH8URF08KNHnn2JOmYUyt",
+   "num": "٥٨",
+   "title": "ترحيل المبيعات للحسابات",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الكاشير",
+    "المبيعات",
+    "ترحيل",
+    "للحسابات",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1hDEon6OPEfDueG1LTqO6d3_7WuKjRgQO",
+   "num": "٥٩",
+   "title": "الترحيل مرفوض — الكمية غير متوفرة",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الترحيل",
+    "الكاشير",
+    "الكميه",
+    "غير",
+    "متوفره",
+    "مرفوض",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1mvG63j8P_IDs6QPKt2FaRWUi29vwc7Ab",
+   "num": "٦٠",
+   "title": "أثر فاتورة المشتريات على الحسابات",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "اثر",
+    "الحسابات",
+    "الكاشير",
+    "المشتريات",
+    "علي",
+    "فاتوره",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1ccED_i6yaOyw1H3pn8Sbi1LZhWkabcFU",
+   "num": "٦٣",
+   "title": "رسوم الخدمة على فاتورة الصالة",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الخدمه",
+    "الصاله",
+    "الكاشير",
+    "رسوم",
+    "علي",
+    "فاتوره",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1Y5U-oxkpIPr2XP6ceqUDVv5iZ-47m6tG",
+   "num": "٦٤",
+   "title": "الفترات المالية",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الفترات",
+    "الكاشير",
+    "الماليه",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1UIKkd43QgsUgbVn34R8VJMHDTu65iZ3C",
+   "num": "٦٥",
+   "title": "مورد جديد وفاتورة شراء آجلة",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "اجله",
+    "الكاشير",
+    "جديد",
+    "شراء",
+    "مورد",
+    "والرقابه",
+    "والمبيعات",
+    "وفاتوره"
+   ]
+  },
+  {
+   "id": "1JXPpLHK41lydPIT9oSdNeAzcfdFVSEiI",
+   "num": "٧٠",
+   "title": "السلف بالأقساط",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "السلف",
+    "الكاشير",
+    "بالاقساط",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1LqFr2sdDk0puSrEBNJG5vFSJ2MacVDUH",
+   "num": "٧٢",
+   "title": "تسجيل الإجازة من الموارد البشرية",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الاجازه",
+    "البشريه",
+    "الكاشير",
+    "الموارد",
+    "تسجيل",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1HuhNo1oB_1jQ_1qp6GnqoeRgNxKPHoaW",
+   "num": "٧٤",
+   "title": "خطة تغذية الموظفين",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الكاشير",
+    "الموظفين",
+    "تغذيه",
+    "خطه",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1Op4ddFD8UFo3g6M6dBucUJKwp8tl7p-h",
+   "num": "74",
+   "title": "خطة وجبات الموظفين",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الكاشير",
+    "الموظفين",
+    "خطه",
+    "والرقابه",
+    "والمبيعات",
+    "وجبات"
+   ]
+  },
+  {
+   "id": "1BEmnzBeM1fiN_YxkCb_xMk7FPfoyv1MV",
+   "num": "٧٥",
+   "title": "النسخ الاحتياطي",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الاحتياطي",
+    "الكاشير",
+    "النسخ",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "186d5OkFozirxjowAodbW3CPmvFCR-aH_",
+   "num": "٧٦",
+   "title": "تبديل لغة الواجهة",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الكاشير",
+    "الواجهه",
+    "تبديل",
+    "لغه",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1cspar36MW6EJSVkzWpknLzApeWzy6GuI",
+   "num": "",
+   "title": "ep62_partial",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "ep62_partial",
+    "الكاشير",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "17Wsagx0SwBMeabNYeE4bphhKklKacsA-",
+   "num": "٢٠",
+   "title": "إيقاف وجبة مؤقتًا",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الكاشير",
+    "ايقاف",
+    "موقتا",
+    "والرقابه",
+    "والمبيعات",
+    "وجبه"
+   ]
+  },
+  {
+   "id": "19UGkmqQ4i3KfEMn8NDp18bgmBUAwD9Fv",
+   "num": "٤٩",
+   "title": "مقارنة المبيعات بالساعة",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الكاشير",
+    "المبيعات",
+    "بالساعه",
+    "مقارنه",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1GAT3G0AYEPNIANYWy7Y_OYDu_mFUgF4M",
+   "num": "٥٥",
+   "title": "إعدادات الطابعات",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "اعدادات",
+    "الطابعات",
+    "الكاشير",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1jiJmJLQa6MRpdzucriENdjJGkmoS5wX7",
+   "num": "٥٧",
+   "title": "إعدادات التسعير لوجبة",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "اعدادات",
+    "التسعير",
+    "الكاشير",
+    "لوجبه",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1Aq1aRmRxaPPPtjmyiWAzErPm51KZbcLw",
+   "num": "",
+   "title": "FERP-72-direct-hr-leave-entry",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "direct",
+    "entry",
+    "ferp",
+    "hr",
+    "leave",
+    "الكاشير",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1DKFw1yrgjRpeT8bmNzGzCWZlG0pJeae9",
+   "num": "٣٤",
+   "title": "فتح اليوم ثم الوردية",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الكاشير",
+    "الورديه",
+    "اليوم",
+    "فتح",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1hBW2doUJAPaO44D72yqVDgemY9L1_uxA",
+   "num": "٥٢",
+   "title": "متابعة التوصيل — دورة كاملة",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "التوصيل",
+    "الكاشير",
+    "دوره",
+    "كامله",
+    "متابعه",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1BwVHPuBE6aj_084Se0WfsIDoseZYkh-D",
+   "num": "٢١",
+   "title": "المخزون اليومي — تسجيل توريد",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الكاشير",
+    "المخزون",
+    "اليومي",
+    "تسجيل",
+    "توريد",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1TqKLBA5QWWqR1mtdXeCKrIc8IvY7Tf3x",
+   "num": "٣٠",
+   "title": "الكوبونات من التعريف حتى السداد",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "التعريف",
+    "السداد",
+    "الكاشير",
+    "الكوبونات",
+    "حتي",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1dV7VMOndjc9wuqzZ2WF_RWqowXGvY5td",
+   "num": "٦٦",
+   "title": "قائمة الدخل",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الدخل",
+    "الكاشير",
+    "قايمه",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1mhWClmkAY0xvLvEXSgV7rI9QbszIWbs2",
+   "num": "٦٧",
+   "title": "ميزان المراجعة",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الكاشير",
+    "المراجعه",
+    "ميزان",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1zC6DngGFBDxuJVIjXjrYFxwMLwlMKNM6",
+   "num": "",
+   "title": "التقرير الختامي بنقاط البيع",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "البيع",
+    "التقرير",
+    "الختامي",
+    "الكاشير",
+    "بنقاط",
+    "والرقابه",
+    "والمبيعات"
+   ]
+  },
+  {
+   "id": "1bg3hQqUuFIfZdao2qQoupisbaX_KHEnh",
+   "num": "01",
+   "title": "الفكرة والدورة المستندية",
+   "section": "الكول سنتر والأوردر أونلاين",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الفكره",
+    "الكول",
+    "المستنديه",
+    "اونلاين",
+    "سنتر",
+    "والاوردر",
+    "والدوره"
+   ]
+  },
+  {
+   "id": "1tbdkI17F2m312OYQn9seos8vK4s1mWWi",
+   "num": "02",
+   "title": "إعداد الكول سنتر والأوردر أونلاين",
+   "section": "الكول سنتر والأوردر أونلاين",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "اعداد",
+    "الكول",
+    "اونلاين",
+    "سنتر",
+    "والاوردر"
+   ]
+  },
+  {
+   "id": "1p5NJ5jRd8YBKmMCY1EAP8dGqeGwHmVa4",
+   "num": "03",
+   "title": "استقبال طلب تليفون في الكول سنتر",
+   "section": "الكول سنتر والأوردر أونلاين",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "استقبال",
+    "الكول",
+    "اونلاين",
+    "تليفون",
+    "سنتر",
+    "طلب",
+    "والاوردر"
+   ]
+  },
+  {
+   "id": "1fPxXwYyeNJ2h-5xgQm248Cp2Gv12VBkq",
+   "num": "04",
+   "title": "نقطة البيع تستقبل الطلب وتبعته للمطبخ",
+   "section": "الكول سنتر والأوردر أونلاين",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "البيع",
+    "الطلب",
+    "الكول",
+    "اونلاين",
+    "تستقبل",
+    "سنتر",
+    "للمطبخ",
+    "نقطه",
+    "والاوردر",
+    "وتبعته"
+   ]
+  },
+  {
+   "id": "1cz4arQfaUlsE1nrxcCB9pvRNukNVcc2w",
+   "num": "05",
+   "title": "متابعة الطلب وتغيير حالته حتى التسليم",
+   "section": "الكول سنتر والأوردر أونلاين",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "التسليم",
+    "الطلب",
+    "الكول",
+    "اونلاين",
+    "حالته",
+    "حتي",
+    "سنتر",
+    "متابعه",
+    "والاوردر",
+    "وتغيير"
+   ]
+  },
+  {
+   "id": "14Htmp3CGxjF7rBvuKlonTB9gFlnxzA2B",
+   "num": "06",
+   "title": "شكاوى العملاء وتطبيق فيرب كولر",
+   "section": "الكول سنتر والأوردر أونلاين",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "العملاء",
+    "الكول",
+    "اونلاين",
+    "سنتر",
+    "شكاوي",
+    "فيرب",
+    "كولر",
+    "والاوردر",
+    "وتطبيق"
+   ]
+  },
+  {
+   "id": "13xbsSBJi4DGOgCb0CwX83eMfbixxBhAm",
+   "num": "07",
+   "title": "الأوردر أونلاين الزبون يطلب بنفسه",
+   "section": "الكول سنتر والأوردر أونلاين",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الاوردر",
+    "الزبون",
+    "الكول",
+    "اونلاين",
+    "بنفسه",
+    "سنتر",
+    "والاوردر",
+    "يطلب"
+   ]
+  },
+  {
+   "id": "1YI_XwZtYdg2ERVQzN9fqgA5T5qmOkdZm",
+   "num": "08",
+   "title": "تقارير الكول سنتر والأوردر أونلاين",
+   "section": "الكول سنتر والأوردر أونلاين",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الكول",
+    "اونلاين",
+    "تقارير",
+    "سنتر",
+    "والاوردر"
+   ]
+  },
+  {
+   "id": "1LuMn8czmvuhLulGq2LAKvDdwQTGo2hWO",
+   "num": "09",
+   "title": "الجانب المحاسبي ترحيل المبيعات للحسابات",
+   "section": "الكول سنتر والأوردر أونلاين",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الجانب",
+    "الكول",
+    "المبيعات",
+    "المحاسبي",
+    "اونلاين",
+    "ترحيل",
+    "سنتر",
+    "للحسابات",
+    "والاوردر"
+   ]
+  },
+  {
+   "id": "1q0YdDiuxurVP5mcovwQZqjvAfkmIhV4C",
+   "num": "٠١",
+   "title": "يوم بيع وأثره على المخزن",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "المخزن",
+    "المخزون",
+    "بيع",
+    "علي",
+    "واثره",
+    "والمشتريات",
+    "يوم"
+   ]
+  },
+  {
+   "id": "1Ka0v8M9EnUsX1LUwqYo_cc2s8pXEqDYc",
+   "num": "٠٢",
+   "title": "قراءة حركة صنف واحد",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "المخزون",
+    "حركه",
+    "صنف",
+    "قراءه",
+    "واحد",
+    "والمشتريات"
+   ]
+  },
+  {
+   "id": "1hTYdl2Q4ZslDl4i-3Fh-o6BmOzpY7iXj",
+   "num": "٠٣",
+   "title": "قائمة الجرد",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الجرد",
+    "المخزون",
+    "قايمه",
+    "والمشتريات"
+   ]
+  },
+  {
+   "id": "1erl6WWjVLttDjZ1hRiLiKHAEF5y0GSqW",
+   "num": "٠٤",
+   "title": "تسجيل فرق الجرد في تسوية مخزنية",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الجرد",
+    "المخزون",
+    "تسجيل",
+    "تسويه",
+    "فرق",
+    "مخزنيه",
+    "والمشتريات"
+   ]
+  },
+  {
+   "id": "13gMwC_HRKOZg-rUuxJsY5h2k_6y4H-Mh",
+   "num": "٠٥",
+   "title": "أنواع الصرف المخزني الخمسة",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الخمسه",
+    "الصرف",
+    "المخزني",
+    "المخزون",
+    "انواع",
+    "والمشتريات"
+   ]
+  },
+  {
+   "id": "1vuDIxgqfVtS6ATlHPHnKfzY-URikKF-W",
+   "num": "٠٦",
+   "title": "تحويل مخزني باستلام يدوي",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "المخزون",
+    "باستلام",
+    "تحويل",
+    "مخزني",
+    "والمشتريات",
+    "يدوي"
+   ]
+  },
+  {
+   "id": "1jOQGPb_YVqUX2LPVoFTxOUf9YXOyUOd-",
+   "num": "٠٧",
+   "title": "الاستلام الآلي أم اليدوي",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الاستلام",
+    "الالي",
+    "المخزون",
+    "اليدوي",
+    "ام",
+    "والمشتريات"
+   ]
+  },
+  {
+   "id": "1cnhlkmvO3Hy7lLO9KEZZ8cZm9fhPrTms",
+   "num": "٠٨",
+   "title": "طلب تحويل أصناف من الفرع",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "اصناف",
+    "الفرع",
+    "المخزون",
+    "تحويل",
+    "طلب",
+    "والمشتريات"
+   ]
+  },
+  {
+   "id": "1ztibkFdRoGJT8UZ7otQhUSPJiY7AEYbZ",
+   "num": "٠٩",
+   "title": "أمر تصنيع من تجهيز الأصناف",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الاصناف",
+    "المخزون",
+    "امر",
+    "تجهيز",
+    "تصنيع",
+    "والمشتريات"
+   ]
+  },
+  {
+   "id": "11xAGZTBHfC8wTy_cXa6B3ZYRFsDnceSu",
+   "num": "١٠",
+   "title": "الرصيد الافتتاحي لمخزن",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الافتتاحي",
+    "الرصيد",
+    "المخزون",
+    "لمخزن",
+    "والمشتريات"
+   ]
+  },
+  {
+   "id": "1a7rv8D2NNl3rcHDTJTGOgFHrRpa86aa4",
+   "num": "١١",
+   "title": "استيراد أصناف من ملف إكسل",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "استيراد",
+    "اصناف",
+    "اكسل",
+    "المخزون",
+    "ملف",
+    "والمشتريات"
+   ]
+  },
+  {
+   "id": "1OzwEaQboef2ApNJGYmraSuMyyRK8TE0V",
+   "num": "١٢",
+   "title": "فاتورة مشتريات تزود المخزن",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "المخزن",
+    "المخزون",
+    "تزود",
+    "فاتوره",
+    "مشتريات",
+    "والمشتريات"
+   ]
+  },
+  {
+   "id": "1LLD0q23NTXfOLh219pnkINiWPQ9nIkxL",
+   "num": "١٣",
+   "title": "متوسط التكلفة بعد شراء بسعر مختلف",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "التكلفه",
+    "المخزون",
+    "بسعر",
+    "شراء",
+    "متوسط",
+    "مختلف",
+    "والمشتريات"
+   ]
+  },
+  {
+   "id": "1LsS57-2SueARFzktTilm9bfyOGyW-7DH",
+   "num": "١٤",
+   "title": "مردود مشتريات",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "المخزون",
+    "مردود",
+    "مشتريات",
+    "والمشتريات"
+   ]
+  },
+  {
+   "id": "1Xzus-edJDhxuhd-YpSgKTUqNc--eDn_K",
+   "num": "١٥",
+   "title": "وجبة بوصفة مكونات",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "المخزون",
+    "بوصفه",
+    "مكونات",
+    "والمشتريات",
+    "وجبه"
+   ]
+  },
+  {
+   "id": "1V0zLCtDme93wLxeaVCUbGRr3NUn03nyb",
+   "num": "١٦",
+   "title": "من يصرف الكميات",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الكميات",
+    "المخزون",
+    "والمشتريات",
+    "يصرف"
+   ]
+  },
+  {
+   "id": "12nqXoL6nyVcFdSOD4Uub47lGr05nt_Ha",
+   "num": "١٧",
+   "title": "ربط المبيعات بمخزن الفرع",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الفرع",
+    "المبيعات",
+    "المخزون",
+    "بمخزن",
+    "ربط",
+    "والمشتريات"
+   ]
+  },
+  {
+   "id": "1YRDm1s47EbJ1U66SB4K98LjOT4-Msgck",
+   "num": "١٨",
+   "title": "إشعار الحد الأدنى للطلب",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "اشعار",
+    "الادني",
+    "الحد",
+    "المخزون",
+    "للطلب",
+    "والمشتريات"
+   ]
+  },
+  {
+   "id": "1VCORI_vKS0w0UXRfP0EhteHeh2X0Z5uK",
+   "num": "STK01",
+   "title": "دورة التحويل",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "التحويل",
+    "المخزون",
+    "دوره",
+    "والمشتريات"
+   ]
+  },
+  {
+   "id": "1ZYKMkC8bfz5ONq-oJUpa-aQd29ElmN2x",
+   "num": "STK02",
+   "title": "الصرف",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الصرف",
+    "المخزون",
+    "والمشتريات"
+   ]
+  },
+  {
+   "id": "1M_5U9OtQLZqGrZkpL0E-WRqXLnrSppta",
+   "num": "STK04",
+   "title": "كارت الصنف",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الصنف",
+    "المخزون",
+    "كارت",
+    "والمشتريات"
+   ]
+  },
+  {
+   "id": "1RYILPGLq1i9BhTbseRgT1ce0HYLiWyfF",
+   "num": "STK05",
+   "title": "أنواع العمليات المخزنية",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "العمليات",
+    "المخزنيه",
+    "المخزون",
+    "انواع",
+    "والمشتريات"
+   ]
+  },
+  {
+   "id": "13qC_uP92_vybJu4Y6VrbNK5HoWyU5qNI",
+   "num": "STK06",
+   "title": "تقارير تقييم المخزون",
+   "section": "المخزون والمشتريات",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "المخزون",
+    "تقارير",
+    "تقييم",
+    "والمشتريات"
+   ]
+  },
+  {
+   "id": "19N-qL4CaIfmDOMPvwhztJ59XqUnEskm7",
+   "num": "HR01",
+   "title": "الترميزات العامة للموظفين",
+   "section": "الموارد البشرية",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "البشريه",
+    "الترميزات",
+    "العامه",
+    "الموارد",
+    "للموظفين"
+   ]
+  },
+  {
+   "id": "1d8pCLjkTPKlWi3KYN4ziPAKtSq8UdE-v",
+   "num": "HR02",
+   "title": "ترميز بنود الرتب",
+   "section": "الموارد البشرية",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "البشريه",
+    "الرتب",
+    "الموارد",
+    "بنود",
+    "ترميز"
+   ]
+  },
+  {
+   "id": "1tb-z6NSjaG0fwSqgJXzO8oq9oyjFOQFv",
+   "num": "HR03",
+   "title": "الفترات الإدارية والإجازات الرسمية",
+   "section": "الموارد البشرية",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الاداريه",
+    "البشريه",
+    "الرسميه",
+    "الفترات",
+    "الموارد",
+    "والاجازات"
+   ]
+  },
+  {
+   "id": "17p5gXfnxRoi99UioK2eIg6I-nSshM9hK",
+   "num": "HR04",
+   "title": "الهيكل الإداري",
+   "section": "الموارد البشرية",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الاداري",
+    "البشريه",
+    "الموارد",
+    "الهيكل"
+   ]
+  },
+  {
+   "id": "1fmNXij9-Jq9zdt2qt1sRO3L6d3ACsfis",
+   "num": "HR05",
+   "title": "بيانات الموظفين",
+   "section": "الموارد البشرية",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "البشريه",
+    "الموارد",
+    "الموظفين",
+    "بيانات"
+   ]
+  },
+  {
+   "id": "1pIV0vfAdVSO3z4XCAdTXNlcyaWQZ4Ct5",
+   "num": "HR06",
+   "title": "فترات الدوام",
+   "section": "الموارد البشرية",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "البشريه",
+    "الدوام",
+    "الموارد",
+    "فترات"
+   ]
+  },
+  {
+   "id": "1JS94n0SkI4jdS1CwRi3FZMUatDIPZ_U-",
+   "num": "HR07",
+   "title": "فترات الدوام وسياسة التأخير",
+   "section": "الموارد البشرية",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "البشريه",
+    "التاخير",
+    "الدوام",
+    "الموارد",
+    "فترات",
+    "وسياسه"
+   ]
+  },
+  {
+   "id": "1QDdH3qau370IBsNlhqMk-m9g0mMt1zwt",
+   "num": "HR08",
+   "title": "البصمة وتسجيل الحضور",
+   "section": "الموارد البشرية",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "البشريه",
+    "البصمه",
+    "الحضور",
+    "الموارد",
+    "وتسجيل"
+   ]
+  },
+  {
+   "id": "1ud4A5KTLYGez1izolYzAS0BuzrzDGPAQ",
+   "num": "HR09",
+   "title": "الإجازات والأذونات والمهام",
+   "section": "الموارد البشرية",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "الاجازات",
+    "البشريه",
+    "الموارد",
+    "والاذونات",
+    "والمهام"
+   ]
+  },
+  {
+   "id": "1F4FpH7vOM_RTI6tRbX7TQ7MYH80PdNGu",
+   "num": "HR10",
+   "title": "السلف",
+   "section": "الموارد البشرية",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "البشريه",
+    "السلف",
+    "الموارد"
+   ]
+  },
+  {
+   "id": "18ox7pQW_1Tv4R6huMFDvw6dSrUEPZgDf",
+   "num": "HR11",
+   "title": "البنود المتغيرة والدائمة",
+   "section": "الموارد البشرية",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "البشريه",
+    "البنود",
+    "المتغيره",
+    "الموارد",
+    "والدايمه"
+   ]
+  },
+  {
+   "id": "1h1W-cBeXhyR5xHIruCrpQnsqmr6gRmK0",
+   "num": "HR12",
+   "title": "احتساب الرواتب وقفل الفترات",
+   "section": "الموارد البشرية",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "احتساب",
+    "البشريه",
+    "الرواتب",
+    "الفترات",
+    "الموارد",
+    "وقفل"
+   ]
+  },
+  {
+   "id": "1WVOaWQlxoi2bf53H3lTaOXd3vA9c2Rme",
+   "num": "HR13",
+   "title": "إنهاء الخدمة ومباشرة العمل",
+   "section": "الموارد البشرية",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "البشريه",
+    "الخدمه",
+    "العمل",
+    "الموارد",
+    "انهاء",
+    "ومباشره"
+   ]
+  },
+  {
+   "id": "1YYSRrzp3pL1SfKzxM-ZnvIEcb9zbM0Bu",
+   "num": "HR15",
+   "title": "تقارير الموارد البشرية",
+   "section": "الموارد البشرية",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "البشريه",
+    "الموارد",
+    "تقارير"
+   ]
+  },
+  {
+   "id": "1LjnSElc6fBMhwdSiv9sOSXKif3MW6NRJ",
+   "num": "HR16",
+   "title": "نقل فترات دوام الموظفين",
+   "section": "الموارد البشرية",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "البشريه",
+    "الموارد",
+    "الموظفين",
+    "دوام",
+    "فترات",
+    "نقل"
+   ]
+  },
+  {
+   "id": "1ZLBGMzpmviTr2yL4Z_-_SB2CkEbU8r6U",
+   "num": "",
+   "title": "تهيئة العروض في نقاط البيع ١ — عرض بنسبة",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "البيع",
+    "العروض",
+    "الكاشير",
+    "بنسبه",
+    "تهيئه",
+    "عرض",
+    "عروض",
+    "نسبه",
+    "نقاط",
+    "والمبيعات",
+    "والرقابه"
+   ]
+  },
+  {
+   "id": "1k35yswSlIsqywzqgVsPZ4Rl-L3Tb91LD",
+   "num": "",
+   "title": "تهيئة العروض في نقاط البيع ٢ — عرض خاص",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "البيع",
+    "العروض",
+    "الكاشير",
+    "تهيئه",
+    "خاص",
+    "عرض",
+    "عروض",
+    "نقاط",
+    "والمبيعات",
+    "والرقابه"
+   ]
+  },
+  {
+   "id": "1QX4V2NYU0Gr9p_7hJaZL9eKIWMS_EjC7",
+   "num": "",
+   "title": "تهيئة العروض في نقاط البيع ٣ — سعر خاص",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "",
+   "desc": "",
+   "keywords": [
+    "اسعار",
+    "البيع",
+    "العروض",
+    "الكاشير",
+    "تهيئه",
+    "خاص",
+    "سعر",
+    "عرض",
+    "عروض",
+    "نقاط",
+    "والمبيعات",
+    "والرقابه"
+   ]
+  },
+  {
+   "id": "ferp-na2ati-loyalty",
+   "num": "",
+   "title": "نقاطي — برنامج ولاء العملاء",
+   "section": "الكاشير والمبيعات والرقابة",
+   "src": "/ferp/assets/video/ferp-na2ati-loyalty.mp4",
+   "desc": "فيرب | نقاطي — برنامج ولاء العملاء: تفعيل الميزة من إعدادات نقاط البيع، ضبط قواعد الكسب ومدة صلاحية النقاط، بطاقات الاسترداد النقدي، ثم بيع حقيقي لعميل مسجل برقم تليفونه وظهور الفاتورة على حسابه في عرض الفواتير.",
+   "keywords": [
+    "فيرب",
+    "FERP",
+    "نقاطي",
+    "نقاط الولاء",
+    "برنامج ولاء",
+    "نقاط البيع",
+    "كاشير",
+    "مطاعم",
+    "إدارة مطاعم",
+    "ERP",
+    "FERP POS",
+    "loyalty points",
+    "customer loyalty",
+    "ولاء",
+    "نقاط",
+    "استرداد",
+    "عملاء"
+   ]
+  }
+ ],
+ "en": [
+  {
+   "id": "1zAVQ7In5ToAXHTGZnmCaMUYThGjfBmrL",
+   "num": "22",
+   "title": "Checking a meal's recipe cost",
+   "section": "التكلفة والتسعير",
+   "sec": "costing",
+   "keywords": []
+  },
+  {
+   "id": "11Qcdry0qzm2auT4BKNdnY3jMKkuyaVZQ",
+   "num": "23",
+   "title": "Component quantities per size",
+   "section": "التكلفة والتسعير",
+   "sec": "costing",
+   "keywords": []
+  },
+  {
+   "id": "1pCtj8pXiJ7uD3iEmUCeL1-1fxPJIp8gZ",
+   "num": "25",
+   "title": "Preparation methods as side dishes",
+   "section": "التكلفة والتسعير",
+   "sec": "costing",
+   "keywords": []
+  },
+  {
+   "id": "1JNnqO1DdVMHM6EjQpQUqgtF853JOKJAW",
+   "num": "28",
+   "title": "Hall, VIP and general prices",
+   "section": "التكلفة والتسعير",
+   "sec": "costing",
+   "keywords": []
+  },
+  {
+   "id": "1lxW-RovnjwLwPrqe_EB8e1nrhMzKJHI8",
+   "num": "29",
+   "title": "A customer offer and a margin check",
+   "section": "التكلفة والتسعير",
+   "sec": "costing",
+   "keywords": []
+  },
+  {
+   "id": "1xJzWrx1xVB98yZ3znC0Q6cGAXMNKWHm4",
+   "num": "31",
+   "title": "A customer discount for one group",
+   "section": "التكلفة والتسعير",
+   "sec": "costing",
+   "keywords": []
+  },
+  {
+   "id": "1ZXardoy8EDSXCDVXggUuSEFEjvS_CqER",
+   "num": "32",
+   "title": "Meal extras in a modifier group",
+   "section": "التكلفة والتسعير",
+   "sec": "costing",
+   "keywords": []
+  },
+  {
+   "id": "1gGl0IRjdZszjOTrScnXRVgMHpZLtEAiJ",
+   "num": "33",
+   "title": "A minimum order price for a period",
+   "section": "التكلفة والتسعير",
+   "sec": "costing",
+   "keywords": []
+  },
+  {
+   "id": "1TEg46yCBd_zyD7JqUX0I4QgH24PvVH_Y",
+   "num": "HR01",
+   "title": "General Codings",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1YRxd-fgKBtZ4AKdvTe-fEbZ5Hh6-1n9a",
+   "num": "HR02",
+   "title": "Salary Articles Coding",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1VS5CnTd8TNxqm9z4g2LMHrpXPujGM-48",
+   "num": "HR03",
+   "title": "Managment Periods and Official Holidays",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1GYOt2l1KXW6XWdPLyY0aT8W3A1cVYSxx",
+   "num": "HR04",
+   "title": "Organizational Structure",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1lpzsfBCuPNCSGSL3hsSvHJyZsNNISqZp",
+   "num": "HR05",
+   "title": "Employee data",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1Z4ymvYBtUu1gtQSaHBmmuNj4lha7Xa49",
+   "num": "HR06",
+   "title": "Attendance Sheets",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1NV_UqzgbEkn5tBihYZIIVCMvdyhUijj3",
+   "num": "HR07",
+   "title": "Shifts and lateness policy",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "16zcq5qmOi9lD7Y5FStKkcWSMa1W73rDq",
+   "num": "HR08",
+   "title": "Fingerprint and attendance",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "13OUr2qRAx-PuNW_f5uYHklV9HLb8ax5I",
+   "num": "HR09",
+   "title": "Leaves, permissions and tasks",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1RykJILPDs9lQMmum3lYmaFgM4pdomXxs",
+   "num": "HR10",
+   "title": "Employee advances and loans",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1bL6exDe3EZwow2kJ4RGBBn5a6tNo4eaV",
+   "num": "HR11",
+   "title": "Variable and fixed salary articles",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "19zeCDjqoVXu7Ta_J7xnWM45OuYZqHnhg",
+   "num": "HR12",
+   "title": "Salary calculation and month closing",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1pFN92NOGqCXyX6Je3M7TTMqdJjwLnL-c",
+   "num": "HR13",
+   "title": "Employee end of service and work resumption",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1_Q3rpFop1S_rvXF9wtUJMMcNecMubOci",
+   "num": "HR15",
+   "title": "HR Reports",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1tp9YkrBd_nJdh-g38Hh128SR6KLcHuPr",
+   "num": "HR16",
+   "title": "Schedule Employee Transfer",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1rXGpLJmjvufZZxlxvR0u-fXgWFG2cJJK",
+   "num": "17",
+   "title": "Linking sales to the branch warehouse",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1CoXX7ujyDjncse8ZnM9VOl1U1A0AvfgQ",
+   "num": "18",
+   "title": "Minimum reorder alert",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1vzHgKcVEu_99_PBTqW7FZyVLvnT4ixIe",
+   "num": "20",
+   "title": "Temporary stop of a product",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1mG_qJ-J4EU3xrudkcugpJqXwW26np0i_",
+   "num": "24",
+   "title": "Combo products with side dishes",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "19vDkImRvk2UH5a7nLkFlnFEPQ_KtsHgM",
+   "num": "30",
+   "title": "Coupon from definition to payment",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1rdE9OLCD0npM51Awtqx69e5dohz125PZ",
+   "num": "34",
+   "title": "Close and reopen a shift",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1o4FCQ5Eyth4aLeljx_qcgFjtjzFvrv0T",
+   "num": "36",
+   "title": "Reviewing a past day in the Daily Closing Report",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1q5bIWYlTBLRj5_UjILQtBk4ZeWJPjA8T",
+   "num": "37",
+   "title": "Reviewing cancellation and return records",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1v9lVKaOZuV-pjEBrFvIjrCWXAJOaTQmd",
+   "num": "38",
+   "title": "Reviewing user login times",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1duTZc7zr6y7Dfy6Ky3qAGERekf9Ley45",
+   "num": "42",
+   "title": "Credit sale and receipt voucher",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1YsBgMQLUFlNA4JEVSvS6beGlnbD9N_D1",
+   "num": "44",
+   "title": "Petty cash expense and cash payment voucher (one saved record)",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1Eimz6fzEOK-hLbgJPXftHagAQuBKZVnI",
+   "num": "45",
+   "title": "Pre-order with a deposit and settling the balance",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "15NfWTJU_3jhwnk-c615NFj08PTcjiQRv",
+   "num": "46",
+   "title": "Comparing a day's sales on the dashboard",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1TgMAQ0ThnZ5QDk38utR1VM9zOqkDJXv4",
+   "num": "47",
+   "title": "Finding the busiest hours of the month",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "17Er-A5Q_PhYM4B48uAve6aCUjLdS1uve",
+   "num": "49",
+   "title": "Branch sales by hour",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1OlUbjHIHX-MlJ5fGkEMt-LKTEB2q8lHl",
+   "num": "49B",
+   "title": "Branch sales monthly and by product",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "16PAS-9eJRmXLGAwe4x5mqfU8GLE_x0R_",
+   "num": "50",
+   "title": "Kitchen display and order preparation",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1itzIc2Yvlpfd4BcDzbFCm_1WB_Xvcck4",
+   "num": "51",
+   "title": "Halls, tables and the captain setting",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1a1m3kP2Q5WiKHGWydhmVP4CoiTIB1PGB",
+   "num": "52",
+   "title": "Follow delivery orders",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1XMKrYY2t6gm1TF05wyH4q6_TxsuYR4X3",
+   "num": "53",
+   "title": "Delivery price by region",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1von_pVRxmw1K6Rkclbx4c_c2pDdT5rH9",
+   "num": "55",
+   "title": "Printer settings",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1bOPp16LG1SBY3S1T8O5fCbPrRPavDLS0",
+   "num": "57",
+   "title": "New meal not showing on the POS sales screen",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "152e69fhRt_KW7PdRULEpU6exxPqLopq8",
+   "num": "58",
+   "title": "Posting sales to accounts",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1iqr3lxqWIoUu0Ria87FFsGzfZjtpNLdR",
+   "num": "60",
+   "title": "Purchase invoice effect on accounts (view entry)",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1SrRNH5JFu22pJhrs05tBZwTwedWkElZU",
+   "num": "63",
+   "title": "Service charge on a dine-in invoice",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1Zj7J3zBGgeuN-klwsxoruaRk8_xcqK0l",
+   "num": "64",
+   "title": "Financial periods",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1MAzd9tOsYPUWd6PVQOsFIWcgBd-MJB3U",
+   "num": "65",
+   "title": "New supplier and deferred purchase invoice",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1V_d5LRf6mnK88VZ6CmVFYKLLALQjV-Tt",
+   "num": "66",
+   "title": "Reading the Income Statement",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1J_wxvpSF_ID_4lClcs-vKlBgx_OWsCUO",
+   "num": "67",
+   "title": "Reading the Trial Balance",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1lal_nPhuOlS6fFok4c3i0Hrnuo9q3JWU",
+   "num": "72",
+   "title": "Leave registered directly by HR",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1FVUBIteZcorq9n-QYJgd1dN_dsGFQnTD",
+   "num": "74",
+   "title": "Employee feeding (POS)",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1QU_3Zfu0rkzGP-lkPqWm8jKby3UE0MTn",
+   "num": "74",
+   "title": "Employees meals plan",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1CTrwiwo5YfQTh7abeFUm2vzO4V2tRtql",
+   "num": "75",
+   "title": "Backup",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1r7AsqMRgI5n7Ofo6OPWLvOJLGGEcU1Iy",
+   "num": "76",
+   "title": "Switching the language",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1l2Ksq0CibTjaaUw5QFECjPpo3fcmQcLZ",
+   "num": "",
+   "title": "Closing report at the point of sale",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1Kll1uKauEOEHy6rr_Y1o3beojt3fbtp4",
+   "num": "",
+   "title": "Setting up offers: percentage offer",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1SIY9rpm1kElzuce9XDv3Net-MGwzTiSn",
+   "num": "",
+   "title": "Setting up offers: special offer",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "15pkSTXDX5EjnF7_IzkfjfXVp9PGul_BP",
+   "num": "",
+   "title": "Setting up offers: special price",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1gjUkd2t7DJ8HdJ2peOAQ5BXZzflnij6n",
+   "num": "01",
+   "title": "A sales day and its stock effect on inventory",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1CEG1-0tTihWU4woGoPoeedc1ihJl4kQC",
+   "num": "STK01",
+   "title": "Transfer cycle",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1a8Q4p_a_w7gFJqRtnBPl8qWyfy7-lHPn",
+   "num": "02",
+   "title": "Reading one item's movement: incoming, issued and available",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1jLHQeLAVz_2958vBpMSaCK3mqNL1N-ID",
+   "num": "STK02",
+   "title": "Goods out",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1Nd_8XD1hIvQ2JcCPyEuz2q8oEczdpWSf",
+   "num": "03",
+   "title": "Stocktaking lists: with and without available quantity",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1W4CjtMLQgzfhvivlF_VVUdPIjHuZCow7",
+   "num": "04",
+   "title": "Recording Inventory Differences in a Stock Adjustment",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1TGSsOjFiSiNYSiC0QwK_oifNtgAGqSEc",
+   "num": "STK04",
+   "title": "Item card",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1nG9GorKQAPSkHSK9eSR-_gPSW6TjVvDs",
+   "num": "05",
+   "title": "The Five Goods Out Types and Why We Record the Reason",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1Cenz7SQE3p4H3V8fO-FrcUsu9mrF8PD2",
+   "num": "STK05",
+   "title": "Stock operation types",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1a2n3Akrhjlo6WrawRXdNkdRq0V9sWpLm",
+   "num": "06",
+   "title": "Warehouse Transfer with Manual Receipt",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "175COI75NZs1OewllKBp6I4GfhSqSgnHB",
+   "num": "STK06",
+   "title": "Stock valuation reports",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1huvyok-wfu4A7DVJXh-mDPXunWhD_HFO",
+   "num": "07",
+   "title": "Automatic or Manual Receipt",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1cR_VnS26kHm4J-izqY6h1SrmxQjqhOc8",
+   "num": "08",
+   "title": "Requesting Items from a Branch",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1qF4q6AhIYq8V7yiKtchJwExi13-dUe5q",
+   "num": "09",
+   "title": "Manufacturing Order (setup to order, final)",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1S8Df64Eczs7Q55r4RWdrILtGMHqKg0in",
+   "num": "10",
+   "title": "Opening Balance for a Warehouse",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1owhe91sZPwhZyvsgd4mv7oY-zyPYQI4j",
+   "num": "11",
+   "title": "Importing Items from Excel (preview and Save)",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "195wXW9-CAlM9T6SdjMrGkeQZUEImYDjq",
+   "num": "12",
+   "title": "Purchase Invoice brings stock in with quantity and cost",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "189VioPI50KJ7kEXyDnNasXoBXNVM76tY",
+   "num": "13",
+   "title": "Average cost after a purchase at a different price",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1yjg9Bcot52wS2Ox2n7cKoU94ixOtR0k2",
+   "num": "14",
+   "title": "Purchase returns",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1QQ6AbjyxsVSBAuFbHxZ3__oqKM0W-YER",
+   "num": "15",
+   "title": "From recipe to stock and accounts (v2 zoom)",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1nBjeE1Z0ZUWFR5iy4S9Z5ssobDo35hUb",
+   "num": "16",
+   "title": "Where sales quantities are posted",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1gHkYLb6QvNySX4cG_yGSwEjDMjpbClHZ",
+   "num": "ACC01",
+   "title": "Chart of Accounts",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1O6WtDWVVQ_0TwbQ4PnMoHs3HYHPtppuE",
+   "num": "ACC02",
+   "title": "Opening Balances",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1MqlW12IAZ4dRoNzisPA5_vQNt7sQtANw",
+   "num": "ACC03",
+   "title": "Receipt and Payment Vouchers",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1OqXlYkZGYYNR9UIQlOiHTuiB5X9Wijz1",
+   "num": "ACC04",
+   "title": "Banks and Cashes",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1rCgFx4C48ikZRNvDnTFMQEUhecRLBbnw",
+   "num": "ACC05",
+   "title": "Currencies",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1fV2yBCd_ghyFTzdn2baSxbkvdb3a1DX3",
+   "num": "ACC06",
+   "title": "Intermediary Accounts",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1vaAo25AFKrh-PJRIerdILpyVuKd-J2Xk",
+   "num": "ACC07",
+   "title": "Manual Journals",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1TCB1xTujg6IE90jHzzmqJ1k3ud4aA6Gk",
+   "num": "ACC08",
+   "title": "Statements",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1XdceRsL_MV6sIpC0RB69z3G4RRUoxLlg",
+   "num": "ACC09",
+   "title": "Documents Reached Due Date",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  }
+ ],
+ "fr": [
+  {
+   "id": "11hqWji-n7rIHSI4jy7WamghtP6WsITme",
+   "num": "17",
+   "title": "Lier les ventes au magasin de la succursale",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1ubr1cSCJyPo_R9KIhbdNJEF-G7Vmad5v",
+   "num": "18",
+   "title": "Alerte de seuil minimum de commande",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1Ef0oRHJFx4Abx8x1VUG_1qiVdPVKEC4x",
+   "num": "20",
+   "title": "Arrêt temporaire d'un produit",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1yhSvCb-iVx0UgG9ZKGkcs3IV-JvLq7Nf",
+   "num": "24",
+   "title": "Repas combinés avec accompagnements",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1EmtATeDA4KkdvuXPeoUBCVFKP6KZveYo",
+   "num": "30",
+   "title": "Coupon de la definition au paiement",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1vF0H4w3QWD5OAdBq2aMB9gKRnDxD3WRk",
+   "num": "34",
+   "title": "Clôturer et rouvrir une rotation d'équipe",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1Wnb5w5N8wKFjJ_U2p9Q4SVqa-AN-kcs_",
+   "num": "36",
+   "title": "Consulter une journée passée dans le Rapport Clôture journalière",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1DRKvLE-UxZncUNTzjPg_1D-7v68xCB-p",
+   "num": "37",
+   "title": "Consulter les annulations et les retours enregistrés",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1MCZOtGxs2QsnD3rvWDQDLHKAu4c5j800",
+   "num": "38",
+   "title": "Consulter les connexions des utilisateurs",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1nv7YJvOVn2TIwmvNaP5C3RdR6fFtUPaB",
+   "num": "42",
+   "title": "Vente à crédit et reçu",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "10B6IxhtNgYGPZdGmxuLn1EMu-nOZixZU",
+   "num": "44",
+   "title": "Dépense de caisse et bon de paiement en espèces (un enregistrement sauvegardé)",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1fa3O90dLf22T_ZjV62LD7LTr_ryLHgvk",
+   "num": "46",
+   "title": "Comparer les ventes d'une journée sur le tableau de bord",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1III_rjYFa-WzeyrFpT9q4c318UOzU6_a",
+   "num": "47",
+   "title": "Trouver les heures les plus chargées du mois",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1eJnM3GLI9HHvTKYMdh76L9ikie8Vw2TM",
+   "num": "49",
+   "title": "Ventes des branches par heure",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "17oaC1b16WIZ2ykUNwmiFvb1o3_M3T05F",
+   "num": "49B",
+   "title": "Ventes des branches mensuel et par repas",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1vgM69OQ-t8ZiO8htVMpxmop5tL6hkhHv",
+   "num": "50",
+   "title": "Écran Cuisine et préparation des commandes",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1Q4lMZ43vYsrnpmXvNP9EzxMnQPoqiqSz",
+   "num": "51",
+   "title": "Salles, tables et option capitaine",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1MKbXS6sQ5huaCXDMFgWPuCWNLmvv1s3q",
+   "num": "52",
+   "title": "Suivi des commandes de livraison",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "11CUdk2NLlNJ_uAUC4d9dGIqchgPKluJh",
+   "num": "53",
+   "title": "Tarif de livraison par région",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1m-96CCoSb32iIYBNKecy5AwypDlyZ43-",
+   "num": "55",
+   "title": "Réglages des imprimantes",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1UOKP2XEDgHZFGt0cRjVtsyv__uzG1WZv",
+   "num": "57",
+   "title": "Nouveau repas absent de l'écran des ventes",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1IgCI6N63cB-Z_k0l-_UDc2ZmdLCoNO7C",
+   "num": "58",
+   "title": "Comptabiliser les ventes",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1z5I2ZxEQAAxvEhx9VxnxCHoQu6dm2zGU",
+   "num": "60",
+   "title": "Effet de la facture d'achat sur les comptes (afficher l'écriture)",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "15EZFsoGpqOHDfrFK44ra6AlQHAt5wBmN",
+   "num": "63",
+   "title": "Frais de service sur une facture sur place",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1ZexSTYRowc9sMaOadYNfsIKqrJfHycR7",
+   "num": "64",
+   "title": "Périodes financières",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1Lu1rqL3vhlzeEGfPDncXB-WT_C36pCDC",
+   "num": "65",
+   "title": "Nouveau fournisseur et facture d'achat à crédit",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1VIFqyUJPvxwmi5QfzWKkBvD_wTTkpQ9l",
+   "num": "66",
+   "title": "Lire le rapport Profits et pertes",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1cbdNKp-XrZNu48Af7wpiOvFOarlBtxPt",
+   "num": "67",
+   "title": "Lire la Balance Vérification",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1rsutJqM_wYMhqbvMnxnlLX6pFXyQ3gDy",
+   "num": "72",
+   "title": "Congé enregistré directement par les RH",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1zmjJReuACYsDyOVYPGHfY_EvqgPNPfcC",
+   "num": "74",
+   "title": "Alimentation des employés (PDV)",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1bXj7wKQHaDbx5gBcAle4YwOqTzqZq-_g",
+   "num": "74",
+   "title": "Plan de repas des employés",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1ynlj55zlRefEiZp43e-Mr7VjKoN3PiLw",
+   "num": "75",
+   "title": "Copies de sauvegarde",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1KGWUPpFlD7kDJL8zahYxgVszVNYyN139",
+   "num": "76",
+   "title": "Changer la langue",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "142aYGd91vepFgUGWRXS4gb1PjF7w04sH",
+   "num": "",
+   "title": "Configuration des offres : offre en pourcentage",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1sBo9OkGwfdKq7VOvz9tC6fKJt9wsnUrr",
+   "num": "",
+   "title": "Configuration des offres : offre spéciale",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1iETiEm8gTOWfhXargWCYbH8TDlhQZ92x",
+   "num": "",
+   "title": "Configuration des offres : prix spécial",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1KDGWi0k-lBNc1Z4o0pn9ZaMF9s6nWJjA",
+   "num": "",
+   "title": "Rapport de clôture du point de vente",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1vQVHq_CGseZY4MYjbsoQEb9hoX52TIAg",
+   "num": "HR01",
+   "title": "Codifications",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1Id95jgmaolVvsfyjKly4ca9bM4RQytqB",
+   "num": "HR02",
+   "title": "Code Rubriques Salaire",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "14VuMyIHp-spc-fxBn-12-q1NitqPDIiE",
+   "num": "HR03",
+   "title": "Périodes administratives et jours fériés",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1Jm8NnI1cWR9KrWx4vLlxMvhsw3NrJiaD",
+   "num": "HR04",
+   "title": "Organigramme",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "18xwd9sp50JNCBgjAa8MXBVSumRK5Y5yC",
+   "num": "HR05",
+   "title": "Données des employés",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "11sBBaIGbJod1czMELZwy2hI_U2DlbTeA",
+   "num": "HR06",
+   "title": "Horaires du travail",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1zmPA7sYhIopNDUrKne5Z1VlMdxRbrFdb",
+   "num": "HR07",
+   "title": "Horaires et politique de retard",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1VcWfH4j2Yt79GyJd9HZaO-8jMUgaES02",
+   "num": "HR08",
+   "title": "Pointeuse et présence",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1GNGify0Od6Lw__OQJC8QPlxm8yll7Tr7",
+   "num": "HR09",
+   "title": "Congés, autorisations et tâches",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1uMOaDyMHnHicRAbTcjIuPHejk060AJ1y",
+   "num": "HR10",
+   "title": "Avances et prêts",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1qMM9i3YIKTTwHAhobwISxwMvfpixhh5O",
+   "num": "HR11",
+   "title": "Rubriques variables et invariables",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1NutaMgD6EuaUM0wjUhDwkA4J_vObFArP",
+   "num": "HR12",
+   "title": "Calcul des salaires et clôture des mois",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "18SMvpT_0rVjmeeEENkKeNaz9ydoXh_gj",
+   "num": "HR13",
+   "title": "Fin de service et reprise du travail",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1MqqnYBOx9XwHr3TQRNvdPCUNJ3EDQkiP",
+   "num": "HR15",
+   "title": "Rapports RH",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1tt4LZ9XbzK6OH-Fm9YD_WL0JVs7-Kcoi",
+   "num": "HR16",
+   "title": "Transfert des heures de travail des employés",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1hnPlwij2rx6UBbwhATHRRG_dzxyoOTJd",
+   "num": "01",
+   "title": "Une journée de vente et son effet sur le stock",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1O2pCXylHiEUI9CBMBTw2eAYWVwhicyBN",
+   "num": "STK01",
+   "title": "Cycle de transfert",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1MMY0npOR-Nc7xKBTZCEppyxKQ6nnbwxS",
+   "num": "02",
+   "title": "Lecture du mouvement d'un article : entrées, sorties et solde",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1mqWAsoPwuVokfKvr9mlJqcWSOhWu7XQ0",
+   "num": "STK02",
+   "title": "Sortie de stock",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1plSVp2RL2btzwW9nfGNru9Wo4VXv3N-a",
+   "num": "03",
+   "title": "Listes d'inventaire : avec et sans quantité disponible",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1a1MKdbqBUaTnXIOiUM_fxtA0I_e5N932",
+   "num": "04",
+   "title": "Enregistrer les écarts d'inventaire dans un ajustement de stock",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "15fsQylcZgRTi5DN8OTikRkUWSHGAH5qE",
+   "num": "STK04",
+   "title": "Fiche article",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1FZn7YAqe6JW1XeeH9LI7EWoPSVU_fq5f",
+   "num": "05",
+   "title": "Les cinq types de sortie de stock et pourquoi en noter le motif",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1IwWfSZ0RO10M1jCLnMhLYOO4Gf-ZrRYc",
+   "num": "STK05",
+   "title": "Types d'operations de stock",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1rHAxh2jG1xIR-vlNtl826xutn15lMhOO",
+   "num": "06",
+   "title": "Transfert de stock avec réception manuelle",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1T6LpvEdrPxg-tARf-yp1Ocl4vQGkjunX",
+   "num": "STK06",
+   "title": "Rapports de valorisation du stock",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "19yOIPrdgs6lpxDe-ff11nLIjnCoZ3dfQ",
+   "num": "07",
+   "title": "Réception automatique ou manuelle",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1EOStQEqGmeSsR2KyU5Scx5fMT2agtwrQ",
+   "num": "08",
+   "title": "Demande de transfert d'articles",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1HTAqth6LkJIJecYFJ_jAMsFe43ZMmNJN",
+   "num": "09",
+   "title": "Ordre de fabrication",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1Gtk6J--imYOEAOmbqST3wQvmje6mO0oS",
+   "num": "10",
+   "title": "Stock d'ouverture d'un magasin",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1JNxHMlprsb7-NYOgjkAmhGiaQtz1ncDd",
+   "num": "11",
+   "title": "Importer des articles depuis Excel (aperçu et Enregistrer)",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1BmPYCSjEZl4f8nVklMsLKznOAqPGUelP",
+   "num": "12",
+   "title": "Facture d'achat quantité et coût en stock",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1LNuwHAw5CHa_l5fbaxwafbHlD-NTQtRs",
+   "num": "13",
+   "title": "Le coût moyen après un achat à un autre prix",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1oXIUmNOBXSBedcFZVpUyZDb3Z6NPH-0i",
+   "num": "14",
+   "title": "Les retours d'achat",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1XRLBWRnUC4adWqGA9GTtw4DGd-9LgHMk",
+   "num": "15",
+   "title": "De la recette au stock et aux comptes (v2 zoom)",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1dsCphEGcK0RM4oDhBwGGgigZZLhiJTsP",
+   "num": "16",
+   "title": "Où se règle la publication des quantités",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1limg0yuAqoxZVQFujyc_PvVyf7xTebwU",
+   "num": "22",
+   "title": "Vérifier le coût d'un repas",
+   "section": "التكلفة والتسعير",
+   "sec": "costing",
+   "keywords": []
+  },
+  {
+   "id": "1tj7a2P80-p7r7TZZgDUa8WrOjhpXXN5P",
+   "num": "23",
+   "title": "Quantités par taille",
+   "section": "التكلفة والتسعير",
+   "sec": "costing",
+   "keywords": []
+  },
+  {
+   "id": "1J1D0BcbjW1ICwj9hTuFDCqSC2ZuHL8ym",
+   "num": "25",
+   "title": "Modes de préparation en accompagnement",
+   "section": "التكلفة والتسعير",
+   "sec": "costing",
+   "keywords": []
+  },
+  {
+   "id": "1F-n4jsrJF8R83Wf_yvdtuocx1irQIjCY",
+   "num": "28",
+   "title": "Prix de la salle, VIP et général",
+   "section": "التكلفة والتسعير",
+   "sec": "costing",
+   "keywords": []
+  },
+  {
+   "id": "18WBzhLKiy5t8OTnB0S-vk8RMw3oEHofI",
+   "num": "29",
+   "title": "Une offre client et un contrôle de marge",
+   "section": "التكلفة والتسعير",
+   "sec": "costing",
+   "keywords": []
+  },
+  {
+   "id": "1CjAdEnQXwpFYVLMAxzqOo_SxdRLyabLY",
+   "num": "31",
+   "title": "Une remise client pour un groupe",
+   "section": "التكلفة والتسعير",
+   "sec": "costing",
+   "keywords": []
+  },
+  {
+   "id": "1JLGPeSnVMO4FPnbPwqfcaUWXvw8Kowgq",
+   "num": "32",
+   "title": "Les suppléments d'un groupe de modificateurs",
+   "section": "التكلفة والتسعير",
+   "sec": "costing",
+   "keywords": []
+  },
+  {
+   "id": "1c4dnbWolmcMZYSJ_EWVHuUuFL_AkJOG1",
+   "num": "33",
+   "title": "Un prix minimum de commande sur une période",
+   "section": "التكلفة والتسعير",
+   "sec": "costing",
+   "keywords": []
+  },
+  {
+   "id": "1uJptgAxE7zqFCirrIXRB0vrNDamPLKP2",
+   "num": "ACC01",
+   "title": "Plan comptable",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1yvCwHxytHPTaTJtmV0yjRBQSB8Rco1uv",
+   "num": "ACC02",
+   "title": "Soldes d'ouverture",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1f2bPeDKW2OZIoZyT6FZ6SxInUV1wNvSZ",
+   "num": "ACC03",
+   "title": "Reçu et bon de paiement",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1jN5xiQBrZZBBqvQAHy0eIAMu5PKYq_ZR",
+   "num": "ACC04",
+   "title": "Banques et caisses",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1hL0QuMGxcwngqos4GPOpuLVqPVOmRL5o",
+   "num": "ACC05",
+   "title": "Devises",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1gowDZ2Kcnl4fWuMztXDHsEMwXxk1d6iI",
+   "num": "ACC06",
+   "title": "Comptes transitoires",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1nDqhhjibvnt-XCwbPk5NYbNgDyJ7zBew",
+   "num": "ACC07",
+   "title": "Écritures de journal",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1uTyjX3K7yfBbZBX3ofYUyV_uRq8KXIGL",
+   "num": "ACC08",
+   "title": "Relevés",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1GD2AF0aF6r6w5RJ20FKD9I2q81JERI0_",
+   "num": "ACC09",
+   "title": "Documents échus",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  }
+ ],
+ "tr": [
+  {
+   "id": "1d6OYGqAdnM-peY9L5k9OQklA103GwRH8",
+   "num": "22",
+   "title": "Bir Yemeğin Reçete Maliyetini Kontrol Etme",
+   "section": "التكلفة والتسعير",
+   "sec": "costing",
+   "keywords": []
+  },
+  {
+   "id": "1e3helQfkBhOHWxOodQSTIss_9veL4rlw",
+   "num": "28",
+   "title": "Salon, VIP ve Genel Fiyatlar",
+   "section": "التكلفة والتسعير",
+   "sec": "costing",
+   "keywords": []
+  },
+  {
+   "id": "1-Ka72zpkFfat5kMEO7-9oetHbGlu6K3N",
+   "num": "33",
+   "title": "Bir Dönem İçin Asgari Sipariş Tutarı",
+   "section": "التكلفة والتسعير",
+   "sec": "costing",
+   "keywords": []
+  },
+  {
+   "id": "1P2ow--x_GurBm6E0bFDMJfTx3zepsouq",
+   "num": "17",
+   "title": "Satışları şube deposuna bağlama",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "12z2QHfwsKNdxFEToWqwUvEGdOoQt1i0d",
+   "num": "30",
+   "title": "Tanımdan ödemeye kupon",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1CyDNm6MpyTVfoR586cruiFYszvKrjHgP",
+   "num": "42",
+   "title": "Veresiye satış ve tahsil fişi",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1o0Zfn99XTWhHxIwspy79xkX-GELdsm1y",
+   "num": "44",
+   "title": "Küçük nakit gider ve nakit ödeme fişi (tek kayıtlı fiş)",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1eVMm6dk23o4J2NNgZIek16sWJaFggyPb",
+   "num": "45",
+   "title": "Kaporalı ön sipariş ve kalan tutarın kapatılması",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1KZ8RI8bAq95S4hDFl7TRcB09ICvdo_Yb",
+   "num": "57",
+   "title": "Yeni yemek satış noktası satış ekranında görünmüyor",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "13y6pGw5fv1dLeFGw8IXZCUB4EKqCpi4M",
+   "num": "58",
+   "title": "Satışların muhasebeye kaydı",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "17R6UCqyhdWSkAG9nonQxnEK30hRhvSZc",
+   "num": "60",
+   "title": "Satın alma faturasının hesaplara etkisi (yevmiyeyi görüntüle)",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1mCbVpNPRtp7FcSMBYlpR0VZioL8cbrNo",
+   "num": "",
+   "title": "Kampanya kurulumu: yüzde kampanyası",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "11ZJQ2m18mv9Vy0YKtZLnmeVbid5cQolU",
+   "num": "",
+   "title": "Kampanya kurulumu: özel fiyat",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "19sBgcKbzeXHB8TgfYHjeJXjeODCibazf",
+   "num": "",
+   "title": "Kampanya kurulumu: özel kampanya",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "10rYOSJoWaNehNOTUpeLLJ2o-gyKvvmm8",
+   "num": "",
+   "title": "Satış noktasında kapanış raporu",
+   "section": "الكاشير والمبيعات والرقابة",
+   "sec": "pos",
+   "keywords": []
+  },
+  {
+   "id": "1Bbz-UbinJq4HhSrW7-cO8APoHG3zntS2",
+   "num": "ACC01",
+   "title": "Hesap plani (hesap agaci ve hesap karti)",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1x_PxrxfF7KPe44j8n28FaqAW2noTCd3i",
+   "num": "ACC02",
+   "title": "Acilis bakiyeleri",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "13PS_BwQasWg3O_Mg8RSAn6oqeK1wttF3",
+   "num": "ACC03",
+   "title": "Tahsil ve odeme fisleri",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1jdnnCeaUS2gbQFhuG3ntuFIUEB6PKfIC",
+   "num": "ACC04",
+   "title": "Kasa ve banka hesaplari",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1Dl6Om9YSPt6LUDeJgegtHtQ2dzK7gWI_",
+   "num": "ACC05",
+   "title": "Para birimleri ve kategorileri",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "10sw7N3DakPATcijUDiLzjbXOJfxZ1PQf",
+   "num": "ACC06",
+   "title": "Ara hesaplar",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1lFcPyGGwPm0uoTYBiM1HQJE_v0NAQ9ec",
+   "num": "ACC07",
+   "title": "Manuel gunluk fisleri",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "199JrjevHsIkShv_3AWVKCXQ8yLZOUzre",
+   "num": "ACC08",
+   "title": "Hesap ekstresi ve gelir tablosu",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1b35ktEKCppc3zAFJNxYVK3mI_nGXE0VO",
+   "num": "ACC09",
+   "title": "Vadesi gelen belgeler",
+   "section": "الحسابات",
+   "sec": "accounting",
+   "keywords": []
+  },
+  {
+   "id": "1ssl6-RZiBaELEt8ftcXPn-3WmwFnIk36",
+   "num": "HR05",
+   "title": "Çalışan bilgisi",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1HusUD4zvKrb40tmrqPT7_OBxWOrxy3dt",
+   "num": "HR06",
+   "title": "Vardiya dönemleri",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1BwY-k5N2Pqx6us92oXuUF6xUaMr67HvX",
+   "num": "HR07",
+   "title": "Vardiyalar ve gecikme politikası",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1Bct879kZX60-RiRw_4ksdzYHdhv2KLp2",
+   "num": "HR08",
+   "title": "Parmak izi ve katılım kaydı",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1u7T-cLD83Y8rJg3Www4pDlBfAnBVOTE5",
+   "num": "HR09",
+   "title": "Tatiller, izinler ve görevler",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1aaitLAbkzMjA6W2eZGkm5WLChL9rIdOX",
+   "num": "HR10",
+   "title": "Çalışan avansları ve borçlar",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1X5CFmB60Tcq_aEP7Q4peWdXOIFiC7GzI",
+   "num": "HR11",
+   "title": "Değişken ve sabit maaş unsurları",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1c758U2L3cJJ1JcMSQ39TzRRyoGlyDzNg",
+   "num": "HR12",
+   "title": "Maaş hesaplama ve dönem kapatma",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1BuD0MeWNPCp5-TIDc6MhYm6qnHWp4pgk",
+   "num": "HR13",
+   "title": "İşe giriş ve hizmet sonu",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1AC8Oz_C0OSRkQ6RDku_qXCXrG1tnmMmk",
+   "num": "HR14",
+   "title": "İK ayarları (Genel Kodlamalar, Maaş Unsurları Kodlama, Managment Periods, Resmi Tatiller, Organizasyon Yapısı)",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1S-Mo85i6n3Th4Te6IR_1wWWRuENYuv2r",
+   "num": "HR15",
+   "title": "İK raporları (Çalışan Raporları, Devam Raporu, Krediler, İzin Bakiyesi, Çalışan Hareketleri, Vardiya Raporu, Maaş Raporu, Parmak İzi Raporları)",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1A8YeDwtFRAXS_wVatQtKCf_mbUllR_kt",
+   "num": "HR16",
+   "title": "Çalışma programı transferi (çalışanı bir çalışma döneminden diğerine taşıma)",
+   "section": "الموارد البشرية",
+   "sec": "hr",
+   "keywords": []
+  },
+  {
+   "id": "1kQuw1gEm8WxrtD4vTo4G3HX10PJfYB6x",
+   "num": "STK01",
+   "title": "Transfer dongusu (istek, transfer, alim)",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1jIqrIY-qVjyqBqojGqED4iQ8qP_QWsT5",
+   "num": "STK02",
+   "title": "Stok cikisi (istek ve cikis)",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1fg-uREoEZwlsK5mXmZblSnI7fcQGSvoD",
+   "num": "STK04",
+   "title": "Malzeme karti",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1btKejha_KfvgNQtS23mjlIGNqQLUpAsU",
+   "num": "STK05",
+   "title": "Stok islem turleri",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1jTk58tHT07JbGWjgK8WG9DveCPw8KDmu",
+   "num": "STK06",
+   "title": "Stok degerleme raporlari",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1j0bdxe0PZnwa_EGIBOiEDvC-uZ44k-Tc",
+   "num": "09",
+   "title": "Üretim Emri",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  },
+  {
+   "id": "1SJGXj3O8CPYkgFVpvtDEYY86xdRZmNI5",
+   "num": "12",
+   "title": "Satın alma faturası stoğa miktar ve maliyetle girer",
+   "section": "المخزون والمشتريات",
+   "sec": "inventory",
+   "keywords": []
+  }
+ ]
+}

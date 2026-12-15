@@ -1,0 +1,8 @@
+/* LTR adjustments on top of the shared (RTL-first) stylesheet */
+html[dir="ltr"] .brand .sub{border-right:0;border-left:1px solid var(--line);padding-right:0;padding-left:11px}
+html[dir="ltr"] .subnav a span{margin-right:0;margin-left:4px}
+html[dir="ltr"] .bar .url{margin-right:0;margin-left:8px}
+html[dir="ltr"] .tree a.on{border-right:0;border-left:3px solid var(--accent)}
+html[dir="ltr"] .chip b{margin-right:0;margin-left:4px}
+html[dir="ltr"] .p-close{margin-right:0;margin-left:auto}
+html[dir="ltr"] .brand{flex-direction:row}
