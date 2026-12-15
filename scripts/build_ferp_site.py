@@ -393,11 +393,20 @@ def page_video(v):
     if next_v:
         nav_links += f'<a href="{u("videos/" + next_v["slug"] + "/")}" style="color:var(--accent)">{esc(next_v["title"])} ←</a>'
     mod_slug = SEC_NAME[v['section']][3]
+    desc_html = esc(v.get('desc') or f"الفيديو ده بيشرح خطوة «{v['title']}» جوه {v['section']} في فيرب.")
+    if v.get('src'):
+        player_html = ('<div class="player"><video controls preload="none" playsinline '
+                       f'poster="{v["thumb"]}" '
+                       'style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#0b0f1a">'
+                       f'<source src="{v["src"]}" type="video/mp4">المتصفح بتاعك مش بيدعم تشغيل الفيديو.</video></div>')
+    else:
+        player_html = ('<div class="player"><button class="cover" '
+                       f'data-id="{v["id"]}" aria-label="شاهد الفيديو" '
+                       f'style="background-image:url(\'{v["thumb"]}\')"><span>▶</span></button></div>')
     body = head(v['title'], f'فيديو شرح: {v["title"]} — قسم {v["section"]} من مكتبة فيرب.', 'videos/') + crumbs(
         [('الرئيسية', ''), ('الفيديوهات', 'videos/'), (SEC_NAME[v['section']][2], f'videos/s/{v["sec_slug"]}/'), (v['title'], None)]) + f"""
 <div class="wrap" style="padding:28px 0 70px;max-width:1000px">
-  <div class="player"><button class="cover" data-id="{v['id']}" aria-label="شاهد الفيديو"
-      style="background-image:url('{v['thumb']}')"><span>▶</span></button></div>
+  {player_html}
   <div style="margin-top:22px;display:flex;justify-content:space-between;gap:20px;align-items:flex-start;flex-wrap:wrap">
     <div style="flex:1;min-width:260px">
       <h1 style="font-size:24px;font-weight:900;line-height:1.4">{esc(v['title'])}</h1>
@@ -408,7 +417,7 @@ def page_video(v):
     <a class="btn btn-ghost btn-sm" href="{u('support/')}">اسأل مساعد فيرب عن النقطة دي</a>
   </div>
   <p style="font-size:14px;line-height:1.95;color:var(--muted);margin-top:18px;max-width:760px">
-    الفيديو ده بيشرح خطوة «{esc(v['title'])}» جوه {esc(v['section'])} في فيرب.
+    {desc_html}
     لو محتاج تفاصيل أكتر عن القسم كله، افتح <a href="{u('system/' + mod_slug + '/')}" style="color:var(--accent);font-weight:700">صفحة القسم</a>،
     أو اسأل مساعد فيرب وهيرشّحلك الفيديو والخطوات.</p>
   <div class="sec-title" style="margin-top:34px"><h3>فيديوهات قريبة</h3>
