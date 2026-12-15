@@ -272,6 +272,10 @@ if FRONTEND_DIR.exists():
     if ferp_dir.exists():
         app.mount("/ferp", StaticFiles(directory=str(ferp_dir), html=True), name="ferp")
 
+    ferp_v2_dir = FRONTEND_DIR / "ferp-v2"
+    if ferp_v2_dir.exists():
+        app.mount("/ferp-v2", StaticFiles(directory=str(ferp_v2_dir), html=True), name="ferp-v2")
+
     @app.get("/")
     def root():
         return FileResponse(str(FRONTEND_DIR / "index.html"))
