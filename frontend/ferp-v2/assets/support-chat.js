@@ -12,7 +12,7 @@
   function esc(s) { return s.replace(/[&<>"']/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]; }); }
   function linkify(t) {
     return esc(t).replace(/(https?:\/\/[^\s<]+)/g, function (u) {
-      return '<a href="' + u + '" target="_blank" rel="noopener" style="color:#c25a05;font-weight:700">' +
+      return '<a href="' + u + '" target="_blank" rel="noopener" style="color:var(--accent-ink,#c25a05);font-weight:700">' +
         u.replace(/^https?:\/\//, "").slice(0, 48) + "</a>";
     });
   }
@@ -44,7 +44,7 @@
         var vids = (d.sources || []).filter(function (s) { return s && s.url && (s.layer === "video" || s.kind === "video" || s.type === "video"); }).slice(0, 3);
         if (vids.length) {
           html += '<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px">' + vids.map(function (v) {
-            return '<a href="' + v.url + '" target="_blank" rel="noopener" style="background:#fff7ef;border:1px solid #f6dcc0;' +
+            return '<a href="' + v.url + '" target="_blank" rel="noopener" style="background:var(--accent-soft,#fff7ef);border:1px solid var(--accent-line,#f6dcc0);' +
               'color:#8a4b10;border-radius:7px;padding:6px 9px;font-size:11px;font-weight:700;text-decoration:none">▶ ' +
               esc(v.title || "فيديو الشرح") + "</a>";
           }).join("") + "</div>";
