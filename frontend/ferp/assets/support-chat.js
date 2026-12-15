@@ -11,9 +11,10 @@
 
   function esc(s) { return s.replace(/[&<>"']/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]; }); }
   function linkify(t) {
-    return esc(t).replace(/(https?:\/\/[^\s<]+)/g, function (u) {
+    return esc(t).replace(/((?:https?:\/\/|tel:|mailto:)[^\s<]+)/g, function (u) {
+      var label = u.replace(/^https?:\/\//, "").replace(/^tel:/, "").replace(/^mailto:/, "");
       return '<a href="' + u + '" target="_blank" rel="noopener" style="color:var(--accent-ink,#c25a05);font-weight:700">' +
-        u.replace(/^https?:\/\//, "").slice(0, 48) + "</a>";
+        label.slice(0, 48) + "</a>";
     });
   }
   function add(role, html) {

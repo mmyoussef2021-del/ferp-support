@@ -74,8 +74,9 @@
 
   function esc(s) { return s.replace(/[&<>"']/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]; }); }
   function linkify(t) {
-    return esc(t).replace(/(https?:\/\/[^\s<]+)/g, function (u) {
-      return '<a href="' + u + '" target="_blank" rel="noopener">' + u.replace(/^https?:\/\//, "").slice(0, 46) + '</a>';
+    return esc(t).replace(/((?:https?:\/\/|tel:|mailto:)[^\s<]+)/g, function (u) {
+      var label = u.replace(/^https?:\/\//, "").replace(/^tel:/, "").replace(/^mailto:/, "");
+      return '<a href="' + u + '" target="_blank" rel="noopener">' + label.slice(0, 46) + '</a>';
     });
   }
   function add(role, html) {

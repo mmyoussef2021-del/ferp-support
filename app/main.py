@@ -16,6 +16,7 @@ from pydantic import BaseModel, Field
 import logging
 
 from . import db
+from . import support as support_flow
 from . import videos as video_catalog
 from .config import BACKEND_DIR, BASE_DIR, settings
 from .index import DOC_EXTS, KnowledgeIndex
@@ -25,10 +26,6 @@ from .rag import rewrite_query
 log = logging.getLogger(__name__)
 
 FRONTEND_DIR = settings.frontend_dir
-NOT_FOUND_REPLY = (
-    "معلش، مش عندي المعلومة دي في دلائل فيرب المتاحة ليّ. "
-    "تحب أوصّلك لفريق الدعم يساعدك فيها؟"
-)
 
 state: dict = {}
 
@@ -130,8 +127,27 @@ def chat(req: ChatRequest, request: Request):
     history = db.recent_messages(conversation_id, 6)
     db.log_message(conversation_id, "user", question)
 
+    # طلب التواصل مع فريق الدعم (أو «اه» على سؤال التحويل) => تحويل حقيقي بلينك شغال
+    wants_human = support_flow.is_support_request(question)
+    confirms_handoff = support_flow.is_affirmative(question) and (
+        wants_human or support_flow.in_support_context(history)
+    )
+    if wants_human or confirms_handoff:
+        reply_text = support_flow.ensure_new(support_flow.handoff_text(0), history)
+        latency = int((time.time() - started) * 1000)
+        mid = db.log_message(
+            conversation_id, "assistant", reply_text, sources=[], confidence=1.0,
+            answered=True, provider="support", latency_ms=latency,
+        )
+        return ChatResponse(
+            conversation_id=conversation_id, message_id=mid, reply=reply_text,
+            answered=True, confidence=1.0, sources=[], show_support=True,
+            provider="support", latency_ms=latency,
+        )
+
     blocked = out_of_scope_reason(question)
     if blocked:
+        blocked = support_flow.ensure_new(blocked, history)
         latency = int((time.time() - started) * 1000)
         mid = db.log_message(
             conversation_id, "assistant", blocked, sources=[], confidence=0.0,
@@ -155,7 +171,7 @@ def chat(req: ChatRequest, request: Request):
 
     if confidence < threshold:
         latency = int((time.time() - started) * 1000)
-        reply_text = NOT_FOUND_REPLY + video_block
+        reply_text = support_flow.ensure_new(support_flow.fallback_reply(video_block), history)
         all_sources = sources + video_sources
         mid = db.log_message(
             conversation_id, "assistant", reply_text, sources=all_sources,
@@ -171,7 +187,7 @@ def chat(req: ChatRequest, request: Request):
     result = compose_answer(question, hits, state["llm"], history=history, extract_query=search_query)
     latency = int((time.time() - started) * 1000)
     if not result.answered or not result.text:
-        reply_text = NOT_FOUND_REPLY + video_block
+        reply_text = support_flow.ensure_new(support_flow.fallback_reply(video_block), history)
         all_sources = sources + video_sources
         mid = db.log_message(
             conversation_id, "assistant", reply_text, sources=all_sources,
@@ -184,7 +200,7 @@ def chat(req: ChatRequest, request: Request):
             show_support=True, provider=result.provider, latency_ms=latency,
         )
 
-    reply_text = result.text + video_block
+    reply_text = support_flow.ensure_new(result.text + video_block, history)
     all_sources = sources + video_sources
     mid = db.log_message(
         conversation_id, "assistant", reply_text, sources=all_sources, confidence=confidence,
