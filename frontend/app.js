@@ -66,9 +66,11 @@
 
   // شيل سطر «المصدر: ...» من نص الإجابة، لأن المصادر بتظهر كشرائح تحت الفقاعة
   function stripSourceLine(text) {
+    // شيل سطر «المصدر: ...» من أي مكان في الرد (المصادر بتفضل في الـAPI واللوج)
     return String(text)
-      .replace(/^[\s\S]*?$/m, (m) => m) // noop for readability
-      .replace(/\n*\s*(المصدر|Source)\s*:.*$/i, "")
+      .split("\n")
+      .filter((line) => !/^\s*(المصدر|Source)\s*:/i.test(line))
+      .join("\n")
       .trim();
   }
 
