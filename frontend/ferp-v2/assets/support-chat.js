@@ -41,7 +41,7 @@
         convId = d.conversation_id || convId;
         if (convId) sessionStorage.setItem("ferp_conv", convId);
         var html = linkify(d.reply || "");
-        var vids = (d.sources || []).filter(function (s) { return s && s.url && (s.kind === "video" || s.type === "video"); }).slice(0, 3);
+        var vids = (d.sources || []).filter(function (s) { return s && s.url && (s.layer === "video" || s.kind === "video" || s.type === "video"); }).slice(0, 3);
         if (vids.length) {
           html += '<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px">' + vids.map(function (v) {
             return '<a href="' + v.url + '" target="_blank" rel="noopener" style="background:#fff7ef;border:1px solid #f6dcc0;' +
