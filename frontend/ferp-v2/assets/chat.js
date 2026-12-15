@@ -52,7 +52,7 @@
   panel.innerHTML =
     '<div class="fc-head"><span class="fc-av">◍</span><div><b>مساعد فيرب</b><small>متصل</small></div>' +
     '<button class="fc-x" aria-label="إغلاق">×</button></div>' +
-    '<div class="fc-msgs"><div class="fc-bub fc-bot">أهلًا 👋 أنا مساعد فيرب. اسأل عن أي حاجة في النظام — نقاط البيع، المخزون، الحسابات، الموارد البشرية — وأقدر أرشّحلك الفيديو اللي يشرحها.</div></div>' +
+    '<div class="fc-msgs"><div class="fc-bub fc-bot">أهلًا، أنا مساعد فيرب. اسأل عن أي حاجة في النظام — نقاط البيع، المخزون، الحسابات، الموارد البشرية — وأقدر أرشّحلك الفيديو اللي يشرحها.</div></div>' +
     '<form class="fc-inp"><input type="text" placeholder="اكتب سؤالك عن فيرب…" aria-label="سؤالك"><button class="fc-send" type="submit" aria-label="إرسال">' +
     '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg></button></form>';
 
