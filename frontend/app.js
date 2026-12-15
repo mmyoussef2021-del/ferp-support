@@ -59,9 +59,13 @@
 
   // اللينكات اللي بتيجي في الرد (زي لينكات فيديوهات الموقع) تتفتح على طول
   function linkify(html) {
-    return String(html).replace(/(https?:\/\/[^\s<]+)/g, function (url) {
-      return '<a href="' + url + '" target="_blank" rel="noopener">' + url + "</a>";
-    });
+    return String(html)
+      .replace(/(https?:\/\/[^\s<]+)/g, function (url) {
+        return '<a href="' + url + '" target="_blank" rel="noopener">' + url.replace(/^https?:\/\//, "").slice(0, 60) + "</a>";
+      })
+      .replace(/([A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,})/g, function (e) {
+        return '<a href="mailto:' + e + '">' + e + "</a>";
+      });
   }
 
   // شيل سطر «المصدر: ...» من نص الإجابة، لأن المصادر بتظهر كشرائح تحت الفقاعة

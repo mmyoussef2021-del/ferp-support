@@ -74,12 +74,13 @@
 
   function esc(s) { return s.replace(/[&<>"']/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]; }); }
   function linkify(t) {
-    var re = /\[([^\]]{1,80})\]\(((?:https?:\/\/|tel:|mailto:)[^\s)]+)\)|((?:https?:\/\/|tel:|mailto:)[^\s<]+)/g;
-    return esc(t).replace(re, function (m, label, url1, url2) {
-      var u = url1 || url2;
-      var text = label || u.replace(/^https?:\/\//, "").replace(/^tel:/, "").replace(/^mailto:/, "");
-      return '<a href="' + u + '" target="_blank" rel="noopener">' + text.slice(0, 60) + '</a>';
-    });
+    return esc(t)
+      .replace(/(https?:\/\/[^\s<]+)/g, function (u) {
+        return '<a href="' + u + '" target="_blank" rel="noopener">' + u.replace(/^https?:\/\//, "").slice(0, 60) + '</a>';
+      })
+      .replace(/([A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,})/g, function (e) {
+        return '<a href="mailto:' + e + '">' + e + '</a>';
+      });
   }
   function add(role, html) {
     var d = document.createElement("div");

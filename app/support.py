@@ -72,7 +72,7 @@ def in_support_context(history: list[dict]) -> bool:
 
 
 def channels() -> list[tuple[str, str]]:
-    """قنوات الدعم المعتمدة بالترتيب: الشات المباشر، الإيميل، واتساب، تليفون."""
+    """قنوات الدعم المعتمدة بالترتيب: الشات المباشر، الإيميل، واتساب (نفس رقم التليفون)."""
     chat = (getattr(settings, "support_chat_url", "") or "").strip()
     email = (settings.support_email or "").strip()
     wa = re.sub(r"\D", "", settings.support_whatsapp or "")
@@ -84,42 +84,43 @@ def channels() -> list[tuple[str, str]]:
         out.append(("إيميل", f"mailto:{email}"))
     if wa:
         out.append(("واتساب", f"https://wa.me/{wa}"))
-    if phone:
-        tel = re.sub(r"[^\d+]", "", phone)
-        if tel:
-            out.append(("تليفون", f"tel:{tel}"))
+    # التليفون بنفس رقم الواتساب، فمش بنكرره كسطر لوحده
     return out
 
-
-_LINK_LABELS = {"شات الدعم المباشر": "افتح الشات", "واتساب": "واتساب فيرب"}
 
 _HEADS = (
     "أكيد — ده فريق الدعم الفني في فيرب، كلّمهم على طول من هنا:",
     "تحت أمرك — دي قنوات فريق الدعم الفني في فيرب:",
-    "تمام — فريق الدعم الفني بيتواصل معاك من القنوات دي:",
+    "تمام — فريق الدعم الفني في فيرب بيتواصل معاك من القنوات دي:",
 )
 _TAILS = (
     "ابعتلهم سؤالك وهما هيكملوا معاك.",
     "قولهم إنك على فيرب وإيه المشكلة، وهما هيتابعوا معاك.",
-    "لو واتساب مش متاح، جرّب التليفون أو الإيميل.",
+    "لو الشات مش فاتح معاك، جرّب الإيميل أو الواتساب.",
 )
+NOT_FOUND_LEAD = "مش لاقي إجابة واضحة للسؤال ده في دلائل فيرب — دي قنوات فريق الدعم الفني:"
+
+
+def _channel_lines() -> list[str]:
+    """سطر لكل قناة: اسم قصير + لينك واحد، من غير تكرار."""
+    lines = []
+    for label, url in channels():
+        if url.startswith("https://wa.me/"):
+            lines.append(f"• واتساب أو تليفون: {url}")
+        elif url.startswith("mailto:"):
+            lines.append(f"• إيميل: {url[len('mailto:'):]}")
+        else:
+            lines.append(f"• {label}: {url}")
+    return lines
 
 
 def handoff_text(variant: int = 0) -> str:
-    """رد التحويل: سطر قصير + لينك الدعم المركزي قابل للضغط."""
+    """رد التحويل: سطر قصير + لينك الدعم المركزي قابل للضغط (نص عادي، بدون ماركداون)."""
     ch = channels()
     if not ch:
         return "معلش، قناة الدعم مش متعرّفة عندي دلوقتي. افتح صفحة «اطلب دعم» من الموقع وهما هيتواصلوا معاك."
-    v = variant % 3
-    lines = [_HEADS[v]]
-    for i, (label, url) in enumerate(ch):
-        star = " (الأسرع)" if i == 0 else ""
-        shown = _LINK_LABELS.get(label)
-        if not shown:
-            shown = url.split(":", 1)[1] if (url.startswith("mailto:") or url.startswith("tel:")) else label
-        lines.append(f"• {label}{star}: [{shown}]({url})")
-    lines.append(_TAILS[v])
-    return "\n".join(lines)
+    v = variant % len(_HEADS)
+    return "\n".join([_HEADS[v]] + _channel_lines() + [_TAILS[v]])
 
 
 def handoff_line() -> str:
@@ -127,15 +128,12 @@ def handoff_line() -> str:
     ch = channels()
     if not ch:
         return "ولو تحب حد من الفريق، افتح صفحة «اطلب دعم» من الموقع."
-    return f"ولو تحب فريق الدعم يتابع معاك: [{ch[0][0]}]({ch[0][1]})"
-
-
-NOT_FOUND_LEAD = "معلش، مش عندي المعلومة دي في دلائل فيرب المتاحة ليّ."
+    return f"ولو تحب فريق الدعم يتابع معاك: {ch[0][1]}"
 
 
 def fallback_reply(extra: str = "") -> str:
-    """رد «مش عندي المعلومة» — بيحمل لينك الدعم على طول، من غير سؤال إذن."""
-    return NOT_FOUND_LEAD + (extra or "") + "\n\n" + handoff_text(0)
+    """رد «مش لاقي إجابة» — بيحمل لينك الدعم على طول، رد واحد مباشر."""
+    return "\n".join([NOT_FOUND_LEAD] + [l for l in (extra or "").split("\n") if l.strip()] + _channel_lines() + [_TAILS[0]])
 
 
 def _norm(t: str) -> str:
