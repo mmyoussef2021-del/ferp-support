@@ -50,34 +50,54 @@ function norm(s) {
     .replace(/[^\p{L}\p{N}]+/gu, " ")
     .trim();
 }
-function toks(s) { return norm(s).split(" ").filter(w => w.length > 2); }
-function score(qt, text) {
-  const set = new Set(toks(text));
+function toks(s) {
+  return norm(s).split(" ").filter(w => w.length > 2).map(w => (w.length > 4 && w.startsWith("ال")) ? w.slice(2) : w);
+}
+// مطابقة عربية عملية: الكلمة تطابق اللي زيها أو اللي بادئتها (الفروع ~ فروع، المخزون ~ مخزون)
+const KBX = KB.map(c => ({ c, k: toks(c.t + " " + c.x) }));
+
+function matchQuery(qt, words) {
+  const freq = new Map();
+  for (const w of words) freq.set(w, (freq.get(w) || 0) + 1);
+  const hit = new Set();
   let s = 0;
-  for (const w of qt) if (set.has(w)) s += 1 + Math.min(1.5, w.length / 8);
-  return s;
+  for (const q of qt) {
+    if (hit.has(q)) continue;
+    let best = 0;
+    for (const [t, c] of freq) {
+      const near = t === q || (q.length >= 3 && t.length >= 3 && (t.startsWith(q) || q.startsWith(t)));
+      if (near && c > best) best = c;
+    }
+    if (best) {
+      hit.add(q);
+      s += 1 + Math.min(1.5, q.length / 8) + 0.25 * (Math.min(best, 4) - 1);
+    }
+  }
+  return { n: hit.size, s };
 }
 function retrieve(question, k) {
   const qt = toks(question);
   if (!qt.length) return [];
-  return KB.map(c => ({ c, s: score(qt, c.t + " " + c.x) }))
-    .filter(r => r.s > 0)
-    .sort((a, b) => b.s - a.s)
-    .slice(0, k)
-    .map(r => r.c);
-}
-function matchedTokens(qt, text) {
-  const set = new Set(toks(text));
-  const seen = new Set();
-  for (const w of qt) if (set.has(w)) seen.add(w);
-  return seen.size;
+  const ranked = KBX.map(r => ({ c: r.c, ...matchQuery(qt, r.k) }))
+    .filter(r => r.n > 0)
+    .sort((a, b) => b.s - a.s);
+  const perPage = new Map();
+  const out = [];
+  for (const r of ranked) {
+    const n = perPage.get(r.c.u) || 0;
+    if (n >= 2) continue;
+    perPage.set(r.c.u, n + 1);
+    out.push(r.c);
+    if (out.length >= k) break;
+  }
+  return out;
 }
 function pickVideos(question, lang, k) {
   const list = VIDEOS[lang] || VIDEOS.ar || [];
   const qt = toks(question);
   if (!qt.length) return [];
-  return list.map(v => ({ v, s: score(qt, v.t), m: matchedTokens(qt, v.t) }))
-    .filter(r => r.m >= 2 && r.s >= 2.5)
+  return list.map(v => ({ v, ...matchQuery(qt, toks(v.t)) }))
+    .filter(r => r.n >= 2 && r.s >= 2.5)
     .sort((a, b) => b.s - a.s)
     .slice(0, k)
     .map(r => r.v);
@@ -144,8 +164,15 @@ export async function onRequestPost(context) {
   if (message.length > MAX_Q) return json({ reply: t.long, conversation_id: convId });
   if (limited(ip)) return json({ reply: t.busy, conversation_id: convId });
 
-  const hits = retrieve(message, 5);
+  let hits = retrieve(message, 8);
   const vids = pickVideos(message, lang, 2);
+  let arq = "";
+  // الدليل عربي: لو السؤال بلغة تانية ومفيش نتايج، نترجمه للعربية وندوّر تاني
+  if (!hits.length && lang !== "ar") {
+    const tr = await askGroq(env, "Translate the user's question into Modern Standard Arabic. Reply with the Arabic translation only, with no explanation and no quotes.", message);
+    arq = (tr.text || "").trim();
+    if (arq) hits = retrieve(arq, 8);
+  }
   if (!hits.length) {
     return json({ reply: t.nf + "\n" + t.sup, conversation_id: convId, answered: false, sources: [] });
   }
