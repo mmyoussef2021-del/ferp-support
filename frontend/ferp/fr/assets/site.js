@@ -10,6 +10,18 @@
         q = document.getElementById("vq"), count = document.getElementById("vcount"),
         empty = document.getElementById("vempty"),
         chips = [].slice.call(document.querySelectorAll(".chips [data-sec]")), sec = "";
+    var PAGE = 24, shown = PAGE, cache = [];
+    var more = document.getElementById("vmore");
+    function cardHtml(v) {
+        return '<a class="vrow" href="' + v.href + '"><div class="th"><img src="' + v.thumb + '" alt="" loading="lazy" width="176" height="99">' +
+          '<div class="play"><span>▶</span></div></div><div class="meta"><h4>' + esc(v.title) + '</h4>' +
+          '<div class="tag">' + esc(v.seclabel || v.section) + " · " + esc(L.video || "video") + " " + esc(v.num) + '</div></div><span class="go">' + esc(L.watch || "Watch") + "</span></a>";
+    }
+    function paint() {
+      list.innerHTML = cache.slice(0, shown).map(cardHtml).join("");
+      if (more) more.hidden = cache.length <= shown;
+    }
+    if (more) more.addEventListener("click", function () { shown += PAGE; paint(); });
     function render() {
       var term = (q && q.value || "").trim().toLowerCase();
       var out = items.filter(function (v) {
@@ -17,11 +29,7 @@
         if (!term) return true;
         return (v.title + " " + v.section + " " + (v.keywords || []).join(" ")).toLowerCase().indexOf(term) > -1;
       });
-      list.innerHTML = out.map(function (v) {
-        return '<a class="vrow" href="' + v.href + '"><div class="th"><img src="' + v.thumb + '" alt="" loading="lazy" width="176" height="99">' +
-          '<div class="play"><span>▶</span></div></div><div class="meta"><h4>' + esc(v.title) + '</h4>' +
-          '<div class="tag">' + esc(v.seclabel || v.section) + " · " + esc(L.video || "video") + " " + esc(v.num) + '</div></div><span class="go">' + esc(L.watch || "Watch") + "</span></a>";
-      }).join("");
+      cache = out; shown = PAGE; paint();
       if (count) count.textContent = out.length;
       if (empty) empty.hidden = out.length > 0;
     }

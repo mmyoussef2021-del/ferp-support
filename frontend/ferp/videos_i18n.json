@@ -1835,7 +1835,7 @@
   {
    "id": "1VS5CnTd8TNxqm9z4g2LMHrpXPujGM-48",
    "num": "HR03",
-   "title": "Managment Periods and Official Holidays",
+   "title": "Yönetim Dönemleri and Official Holidays",
    "section": "الموارد البشرية",
    "sec": "hr",
    "keywords": []
@@ -3327,7 +3327,7 @@
   {
    "id": "1Bbz-UbinJq4HhSrW7-cO8APoHG3zntS2",
    "num": "ACC01",
-   "title": "Hesap plani (hesap agaci ve hesap karti)",
+   "title": "Hesap planı (hesap ağacı ve hesap kartı)",
    "section": "الحسابات",
    "sec": "accounting",
    "keywords": []
@@ -3335,7 +3335,7 @@
   {
    "id": "1x_PxrxfF7KPe44j8n28FaqAW2noTCd3i",
    "num": "ACC02",
-   "title": "Acilis bakiyeleri",
+   "title": "Açılış bakiyeleri",
    "section": "الحسابات",
    "sec": "accounting",
    "keywords": []
@@ -3343,7 +3343,7 @@
   {
    "id": "13PS_BwQasWg3O_Mg8RSAn6oqeK1wttF3",
    "num": "ACC03",
-   "title": "Tahsil ve odeme fisleri",
+   "title": "Tahsil ve ödeme fişleri",
    "section": "الحسابات",
    "sec": "accounting",
    "keywords": []
@@ -3351,7 +3351,7 @@
   {
    "id": "1jdnnCeaUS2gbQFhuG3ntuFIUEB6PKfIC",
    "num": "ACC04",
-   "title": "Kasa ve banka hesaplari",
+   "title": "Kasa ve banka hesapları",
    "section": "الحسابات",
    "sec": "accounting",
    "keywords": []
@@ -3375,7 +3375,7 @@
   {
    "id": "1lFcPyGGwPm0uoTYBiM1HQJE_v0NAQ9ec",
    "num": "ACC07",
-   "title": "Manuel gunluk fisleri",
+   "title": "Manuel günlük fişleri",
    "section": "الحسابات",
    "sec": "accounting",
    "keywords": []
@@ -3471,7 +3471,7 @@
   {
    "id": "1AC8Oz_C0OSRkQ6RDku_qXCXrG1tnmMmk",
    "num": "HR14",
-   "title": "İK ayarları (Genel Kodlamalar, Maaş Unsurları Kodlama, Managment Periods, Resmi Tatiller, Organizasyon Yapısı)",
+   "title": "İK ayarları (Genel Kodlamalar, Maaş Unsurları Kodlama, Yönetim Dönemleri, Resmi Tatiller, Organizasyon Yapısı)",
    "section": "الموارد البشرية",
    "sec": "hr",
    "keywords": []
@@ -3495,7 +3495,7 @@
   {
    "id": "1kQuw1gEm8WxrtD4vTo4G3HX10PJfYB6x",
    "num": "STK01",
-   "title": "Transfer dongusu (istek, transfer, alim)",
+   "title": "Transfer döngüsü (istek, transfer, alım)",
    "section": "المخزون والمشتريات",
    "sec": "inventory",
    "keywords": []
@@ -3503,7 +3503,7 @@
   {
    "id": "1jIqrIY-qVjyqBqojGqED4iQ8qP_QWsT5",
    "num": "STK02",
-   "title": "Stok cikisi (istek ve cikis)",
+   "title": "Stok çıkışı (istek ve çıkış)",
    "section": "المخزون والمشتريات",
    "sec": "inventory",
    "keywords": []
@@ -3511,7 +3511,7 @@
   {
    "id": "1fg-uREoEZwlsK5mXmZblSnI7fcQGSvoD",
    "num": "STK04",
-   "title": "Malzeme karti",
+   "title": "Malzeme kartı",
    "section": "المخزون والمشتريات",
    "sec": "inventory",
    "keywords": []
@@ -3519,7 +3519,7 @@
   {
    "id": "1btKejha_KfvgNQtS23mjlIGNqQLUpAsU",
    "num": "STK05",
-   "title": "Stok islem turleri",
+   "title": "Stok işlem türleri",
    "section": "المخزون والمشتريات",
    "sec": "inventory",
    "keywords": []
@@ -3527,7 +3527,7 @@
   {
    "id": "1jTk58tHT07JbGWjgK8WG9DveCPw8KDmu",
    "num": "STK06",
-   "title": "Stok degerleme raporlari",
+   "title": "Stok değerleme raporları",
    "section": "المخزون والمشتريات",
    "sec": "inventory",
    "keywords": []

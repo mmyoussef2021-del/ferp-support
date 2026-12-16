@@ -292,3 +292,9 @@ nav ul{white-space:nowrap;gap:16px}
 .contact-card .row a:not(.btn){color:var(--accent);font-weight:800}
 .contact-card .row a:hover{text-decoration:underline}
 .contact-card .h + .row{margin-top:10px}
+
+/* P1: card visuals */
+.mod img.vthumb,.feat img.vthumb{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:7px;margin:0 0 12px;display:block;background:var(--navy)}
+.mod img.vthumb{margin-bottom:14px}
+.faqq a{text-decoration:none}
+.faqq a:hover{text-decoration:underline}
