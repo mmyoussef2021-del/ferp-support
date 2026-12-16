@@ -1,7 +1,7 @@
 {
  "source": "https://ferp-support.pages.dev/ferp/",
  "note": "كتالوج فيديوهات موقع فيرب — بيتبني من قسم «شرح النظام» في الصفحة",
- "count": 109,
+ "count": 110,
  "videos": [
   {
    "id": "1Sd6Oyqq0cAjRyjdErda9NYYIofB_WR_I",
@@ -1753,6 +1753,24 @@
     "نقاط",
     "استرداد",
     "عملاء"
+   ]
+  },
+  {
+   "id": "17gYc0MVf8KVWHu_DSMW5EsTMeveWnMvC",
+   "num": "HR17",
+   "title": "ترميز الراتب بالساعة (Hourly Wage)",
+   "title_clean": "ترميز الراتب بالساعة (Hourly Wage)",
+   "section": "الموارد البشرية",
+   "url": "https://drive.google.com/file/d/17gYc0MVf8KVWHu_DSMW5EsTMeveWnMvC/view",
+   "src": "",
+   "keywords": [
+    "الراتب",
+    "الساعه",
+    "بالساعه",
+    "ترميز",
+    "الاجور",
+    "hourly",
+    "wage"
    ]
   }
  ]

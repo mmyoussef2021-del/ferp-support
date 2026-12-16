@@ -23,3 +23,18 @@ npx wrangler pages deploy dist --project-name ferp-support --branch main
 `functions/_kb.json` is generated from the built pages by `pages/build_kb.py`.
 
 `scripts/build_seo.py` adds canonical, Open Graph, Twitter and JSON-LD tags to every page and writes `sitemap.xml` + `robots.txt`; `scripts/build_ferp_site.py` calls it at the end of a build. The host comes from `SITE` in `scripts/build_ferp_site.py`, so a custom domain is a one-line change.
+
+## Videos
+
+Video bytes are not part of this project. Every video page points at the
+`ferp-videos-range` Worker, which serves byte ranges from two Pages projects:
+`ferp-videos` (the original 333 files) and `ferp-videos-extra` (videos added
+later). The Worker tries the first origin and falls back to the second, so a
+new video only needs to be uploaded to `ferp-videos-extra` under the same key
+pattern (`ar/vNNN.mp4`, NNN = the page number) and a page built for it.
+
+A new Arabic video means: add it to `frontend/ferp/videos.json`, create
+`frontend/ferp/ar/videos/video-<n>/index.html` with the same player markup
+(`controlslist="nodownload" disablepictureinpicture oncontextmenu="return false"`),
+a thumbnail in `ar/assets/thumbs/<drive id>.jpg`, and update the section page,
+the videos listing and the footer counts.
