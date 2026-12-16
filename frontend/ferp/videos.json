@@ -1,7 +1,7 @@
 {
  "source": "https://ferp-support.pages.dev/ferp/",
  "note": "كتالوج فيديوهات موقع فيرب — بيتبني من قسم «شرح النظام» في الصفحة",
- "count": 110,
+ "count": 111,
  "videos": [
   {
    "id": "1Sd6Oyqq0cAjRyjdErda9NYYIofB_WR_I",
@@ -1771,6 +1771,24 @@
     "الاجور",
     "hourly",
     "wage"
+   ]
+  },
+  {
+   "id": "ferp-install-ar",
+   "num": "INS01",
+   "title": "تركيب فيرب على السيرفر — دليل كامل",
+   "title_clean": "تركيب فيرب على السيرفر — دليل كامل",
+   "section": "التركيب والتهيئة",
+   "url": "https://ferp-support.pages.dev/ferp/ar/videos/video-111/",
+   "src": "",
+   "keywords": [
+    "تركيب",
+    "تنصيب",
+    "سيرفر",
+    "install",
+    "server",
+    "iis",
+    "ويندوز"
    ]
   }
  ]
