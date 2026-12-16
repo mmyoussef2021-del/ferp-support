@@ -68,8 +68,7 @@ def main():
             '<div class="player" data-player="r2"><video controls controlslist="nodownload" disablepictureinpicture oncontextmenu="return false" preload="metadata" playsinline '
             'poster="%s" style="position:absolute;inset:0;width:100%%;height:100%%;object-fit:contain;background:#0b0f1a">'
             '<source src="%s" type="video/mp4"></video></div>'
-            '<p class="player-fallback"><a href="%s" target="_blank" rel="noopener">%s</a></p>'
-        ) % (poster, src, src, FALLBACK[lang])
+        ) % (poster, src)
         html = html[: m.start()] + block + html[m.end():]
         changed += 1
         if not args.dry_run:
