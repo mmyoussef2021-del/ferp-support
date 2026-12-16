@@ -317,7 +317,7 @@ def build_lang(lang):
         mod_slug = {'pos': 'pos', 'inventory': 'inventory', 'accounting': 'accounting', 'callcenter': 'callcenter', 'hr': 'hr', 'costing': 'reports'}[v['sec_slug']]
         desc_html = esc(v.get('desc') or f'{v["title"]} — {v["sec_label"]}')
         if v.get('src'):
-            player = ('<div class="player"><video controls preload="none" playsinline '
+            player = ('<div class="player"><video controls controlslist="nodownload" disablepictureinpicture oncontextmenu="return false" preload="none" playsinline '
                       f'poster="{v["thumb"]}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#0b0f1a">'
                       f'<source src="{u("assets/video/" + v["src"].split("/")[-1])}" type="video/mp4"></video></div>')
         else:

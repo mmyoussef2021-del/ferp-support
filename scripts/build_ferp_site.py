@@ -399,7 +399,7 @@ def page_video(v):
     mod_slug = SEC_NAME[v['section']][3]
     desc_html = esc(v.get('desc') or f"الفيديو ده بيشرح خطوة «{v['title']}» جوه {v['section']} في فيرب.")
     if v.get('src'):
-        player_html = ('<div class="player"><video controls preload="none" playsinline '
+        player_html = ('<div class="player"><video controls controlslist="nodownload" disablepictureinpicture oncontextmenu="return false" preload="none" playsinline '
                        f'poster="{v["thumb"]}" '
                        'style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#0b0f1a">'
                        f'<source src="{v["src"]}" type="video/mp4">المتصفح بتاعك مش بيدعم تشغيل الفيديو.</video></div>')

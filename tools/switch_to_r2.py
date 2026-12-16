@@ -20,10 +20,10 @@ import os
 import re
 
 FALLBACK = {
-    "ar": "الفيديو مش بيفتح؟ نزّله أو افتحه في تاب جديد ↗",
-    "en": "Video not playing? Open or download it in a new tab ↗",
-    "fr": "La vidéo ne se lit pas ? Ouvrez-la ou téléchargez-la dans un nouvel onglet ↗",
-    "tr": "Video oynamıyor mu? Yeni sekmede açın veya indirin ↗",
+    "ar": "الفيديو مش بيفتح؟ افتحه في تاب جديد ↗",
+    "en": "Video not playing? Open it in a new tab ↗",
+    "fr": "La vidéo ne se lit pas ? Ouvrez-la dans un nouvel onglet ↗",
+    "tr": "Video oynamıyor mu? Yeni sekmede açın ↗",
 }
 
 PLAYER = re.compile(r'<div class="player"><button class="cover" data-id="([A-Za-z0-9_-]+)"[^>]*>.*?</button></div>(?:<p class="player-fallback">.*?</p>)?', re.S)
@@ -65,7 +65,7 @@ def main():
         src = "%s/%s/v%03d.mp4" % (base, lang, n)
         poster = "/ferp/%s/assets/thumbs/%s.jpg" % (lang, fid)
         block = (
-            '<div class="player" data-player="r2"><video controls preload="metadata" playsinline '
+            '<div class="player" data-player="r2"><video controls controlslist="nodownload" disablepictureinpicture oncontextmenu="return false" preload="metadata" playsinline '
             'poster="%s" style="position:absolute;inset:0;width:100%%;height:100%%;object-fit:contain;background:#0b0f1a">'
             '<source src="%s" type="video/mp4"></video></div>'
             '<p class="player-fallback"><a href="%s" target="_blank" rel="noopener">%s</a></p>'
