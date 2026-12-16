@@ -20,7 +20,7 @@ REPO = Path(__file__).resolve().parents[1]
 SRC = REPO / 'frontend' / 'ferp'
 OUT = REPO / 'frontend' / 'ferp'
 BASE = '/ferp'
-SITE = 'https://ferp-support.onrender.com'
+SITE = 'https://ferp-support.pages.dev'
 
 vids = json.load(open(SRC / 'videos.json', encoding='utf-8'))['videos']
 NVID = len(vids)

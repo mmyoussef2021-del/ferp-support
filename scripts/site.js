@@ -45,7 +45,7 @@
   });
 
   /* ---------- assistant: نفس باك-إند فيرب على ريندر (عنوان مطلق) ---------- */
-  var API = "https://ferp-support.onrender.com/api/chat";
+  var API = "/api/chat";
   var LANG = (document.documentElement.lang || "ar").slice(0, 2);
   var convId = null;
   try { convId = sessionStorage.getItem("ferp_conv"); } catch (e) {}

@@ -260,7 +260,7 @@ def reply_block(matches: list[dict], lang: str = "ar") -> str:
             if not hit:
                 continue
             title, pos = hit
-            lines.append(f"• «{title}» — https://ferp-support.onrender.com/ferp/{lang}/videos/video-{pos}/")
+            lines.append(f"• «{title}» — https://ferp-support.pages.dev/ferp/{lang}/videos/video-{pos}/")
         return "\n".join(lines) if len(lines) > 2 else ""
     lines = ["", "🎬 فيديو يشرح النقطة دي من موقع فيرب:"]
     for v in matches:
