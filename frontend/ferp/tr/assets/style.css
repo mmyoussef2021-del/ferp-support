@@ -287,3 +287,16 @@ html[dir="ltr"] .brand{flex-direction:row}
 .player-fallback{margin-top:10px;font-size:12.5px;line-height:1.9}
 .player-fallback a{color:var(--accent);font-weight:700}
 @media(max-width:520px){.player-loading{padding:0 10px 10px}.player-loading .pl-box{padding:8px 11px;gap:5px;border-radius:9px}.player-loading .spin{width:20px;height:20px;border-width:2px}.player-loading b{font-size:11px}.player-loading small{display:none}}
+
+/* --- P0: library meta, language notice, RTL isolation --- */
+.libnote{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px 16px;font-size:13px;line-height:1.9;color:var(--ink2)}
+.libnote b{color:var(--ink)}
+.vrow .vmeta{display:flex;gap:10px;align-items:center;margin-top:6px;font-size:11px;color:var(--muted)}
+.vrow .dur{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums;font-weight:700;letter-spacing:.02em}
+.vrow .lng{direction:ltr;unicode-bidi:isolate;letter-spacing:.06em;border:1px solid var(--line);border-radius:20px;padding:1px 7px;background:var(--soft)}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.flag{direction:ltr;unicode-bidi:isolate}
+[dir="rtl"] .send{transform:scaleX(-1)}
+.contact-card .row a{color:var(--accent);font-weight:800}
+.contact-card .row a:hover{text-decoration:underline}
+.contact-card .h + .row{margin-top:10px}
