@@ -21,6 +21,8 @@ SRC = REPO / 'frontend' / 'ferp'
 OUT = REPO / 'frontend' / 'ferp'
 BASE = '/ferp'
 SITE = 'https://ferp-support.pages.dev'
+# شغّلها True لما الدومين النهائي يتحدد، عشان جوجل يفهرس الموقع
+INDEXABLE = False
 
 vids = json.load(open(SRC / 'videos.json', encoding='utf-8'))['videos']
 NVID = len(vids)
@@ -540,3 +542,11 @@ page_company(); page_branches(); page_contact()
 pages = list(OUT.rglob('index.html'))
 print('pages:', len(pages))
 print('videos:', len(vids))
+
+# canonical + Open Graph + Twitter + JSON-LD + sitemap.xml + robots.txt
+# (the host comes from SITE above)
+try:
+    from build_seo import apply as apply_seo
+    print('seo:', apply_seo(OUT, SITE, INDEXABLE))
+except Exception as exc:  # never fail a build over the tags
+    print('seo skipped:', exc)

@@ -14,7 +14,12 @@ Deploy (needs a Cloudflare API token with Pages:Edit):
 ```bash
 cp -r frontend/ferp dist_tmp && mkdir -p dist && mv dist_tmp dist/ferp
 cp frontend/ferp/index.html dist/index.html
+# sitemap.xml and robots.txt belong at the site root, not under /ferp/
+mv dist/ferp/sitemap.xml dist/sitemap.xml
+mv dist/ferp/robots.txt dist/robots.txt
 npx wrangler pages deploy dist --project-name ferp-support --branch main
 ```
 
 `functions/_kb.json` is generated from the built pages by `pages/build_kb.py`.
+
+`scripts/build_seo.py` adds canonical, Open Graph, Twitter and JSON-LD tags to every page and writes `sitemap.xml` + `robots.txt`; `scripts/build_ferp_site.py` calls it at the end of a build. The host comes from `SITE` in `scripts/build_ferp_site.py`, so a custom domain is a one-line change.
