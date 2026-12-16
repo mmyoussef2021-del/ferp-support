@@ -15,7 +15,8 @@
     function cardHtml(v) {
         return '<a class="vrow" href="' + v.href + '"><div class="th"><img src="' + v.thumb + '" alt="" loading="lazy" width="176" height="99">' +
           '<div class="play"><span>▶</span></div></div><div class="meta"><h4>' + esc(v.title) + '</h4>' +
-          '<div class="tag">' + esc(v.seclabel || v.section) + " · " + esc(L.video || "video") + " " + esc(v.num) + '</div></div><span class="go">' + esc(L.watch || "Watch") + "</span></a>";
+          '<div class="tag">' + esc(v.seclabel || v.section) + (v.num ? " · " + esc(L.video || "video") + " " + esc(v.num) : "") + '</div>' +
+          '<div class="vmeta"><span class="dur">' + esc(v.dur || "") + '</span><span class="lng">' + esc(v.langs || "") + '</span></div></div><span class="go">' + esc(L.watch || "Watch") + "</span></a>";
     }
     function paint() {
       list.innerHTML = cache.slice(0, shown).map(cardHtml).join("");
