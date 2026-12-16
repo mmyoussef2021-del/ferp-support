@@ -37,11 +37,33 @@
 
   var cover = document.querySelector(".player .cover");
   if (cover) cover.addEventListener("click", function () {
-    var id = cover.getAttribute("data-id"), f = document.createElement("iframe");
+    var id = cover.getAttribute("data-id"), box = cover.parentNode;
+    var lang = (document.documentElement.lang || "ar").slice(0, 2);
+    var TXT = {
+      ar: { load: "بيحمّل من درايف…", slow: "التحميل بياخد وقت — لو مش بيفتح استخدم اللينك تحت البلير" },
+      en: { load: "Loading from Drive…", slow: "Still loading — if nothing plays, use the link under the player" },
+      fr: { load: "Chargement depuis Drive…", slow: "Toujours en chargement — utilisez le lien sous le lecteur" },
+      tr: { load: "Drive'dan yükleniyor…", slow: "Hâlâ yükleniyor — açılmazsa oynatıcının altındaki bağlantıyı kullanın" }
+    }[lang] || { load: "Loading…", slow: "" };
+    var ld = document.createElement("div");
+    ld.className = "player-loading";
+    ld.innerHTML = '<div class="pl-box"><span class="spin"></span><b></b><small></small></div>';
+    ld.querySelector("b").textContent = L.loading_drive || TXT.load;
+    box.appendChild(ld);
+    var f = document.createElement("iframe");
     f.src = "https://drive.google.com/file/d/" + id + "/preview";
     f.allow = "autoplay; fullscreen"; f.setAttribute("allowfullscreen", "");
     f.setAttribute("title", L.video_player_title || "FERP video");
-    cover.parentNode.appendChild(f); cover.remove();
+    var frameLoaded = false;
+    f.addEventListener("load", function () { frameLoaded = true; });
+    box.appendChild(f);
+    cover.remove();
+    setTimeout(function () {
+      var sm = ld.querySelector("small");
+      if (!frameLoaded && sm && TXT.slow) sm.textContent = TXT.slow;
+    }, 8000);
+    setTimeout(function () { ld.classList.add("hide"); }, 10000);
+    setTimeout(function () { if (ld.parentNode) ld.parentNode.removeChild(ld); }, 11000);
   });
 
   /* ---------- assistant: نفس باك-إند فيرب على ريندر (عنوان مطلق) ---------- */

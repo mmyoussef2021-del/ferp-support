@@ -275,3 +275,15 @@ html[dir="ltr"] .tree a.on{border-right:0;border-left:3px solid var(--accent)}
 html[dir="ltr"] .chip b{margin-right:0;margin-left:4px}
 html[dir="ltr"] .p-close{margin-right:0;margin-left:auto}
 html[dir="ltr"] .brand{flex-direction:row}
+
+/* ---------- player: Drive loading state + fallback link ---------- */
+.player-loading{position:absolute;inset:0;display:grid;place-items:end center;align-content:end;z-index:3;pointer-events:none;text-align:center;padding:0 14px 16px;transition:opacity .4s ease}
+.player-loading.hide{opacity:0}
+.player-loading .pl-box{background:rgba(11,15,26,.74);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:14px 18px;display:grid;gap:9px;justify-items:center}
+.player-loading .spin{width:32px;height:32px;border-radius:50%;border:3px solid rgba(255,255,255,.22);border-top-color:#f38121;animation:plspin .9s linear infinite}
+.player-loading b{font-size:13.5px;font-weight:700;color:#f2f5fb;line-height:1.6}
+.player-loading small{font-size:11.5px;color:#b9c2d4;line-height:1.6}
+@keyframes plspin{to{transform:rotate(360deg)}}
+.player-fallback{margin-top:10px;font-size:12.5px;line-height:1.9}
+.player-fallback a{color:var(--accent);font-weight:700}
+@media(max-width:520px){.player-loading{padding:0 10px 10px}.player-loading .pl-box{padding:8px 11px;gap:5px;border-radius:9px}.player-loading .spin{width:20px;height:20px;border-width:2px}.player-loading b{font-size:11px}.player-loading small{display:none}}
