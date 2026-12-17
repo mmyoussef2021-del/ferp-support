@@ -195,3 +195,49 @@ C['tr'] = dict(
  hero_btn_ask='FERP asistanına sor',
  video_player_title='FERP anlatım videosu',
 )
+
+# ---------------------------------------------------------------- v6: ديمو + بحث
+C['ar'].update(
+ demo_btn='اطلب ديمو',
+ demo_title='جرّب فيرب على مطعمك',
+ demo_sub='ابعتلنا اسم مطعمك والمدينة، وفريق فيرب يجهّزلك عرض تجريبي على بياناتك.',
+ demo_name='اسم المطعم', demo_city='المدينة', demo_send='ابعت على واتساب',
+ demo_note='هيفتح واتساب برسالة جاهزة فيها بياناتك — تعدّلها قبل الإرسال لو حبيت.',
+ demo_msg='السلام عليكم، عايز أعمل عرض تجريبي (ديمو) لفيرب.\nاسم المطعم: {name}\nالمدينة: {city}',
+ search_btn='بحث', search_title='بحث في موقع فيرب', search_ph='دوّر على فيديو أو سؤال…',
+ search_none='مفيش نتايج مطابقة. جرّب كلمة تانية أو اسأل مساعد فيرب.',
+ search_video='فيديو', search_faq='سؤال شائع', search_close='إغلاق',
+)
+C['en'].update(
+ demo_btn='Book a demo',
+ demo_title='See FERP on your own restaurant',
+ demo_sub='Send your restaurant name and city, and the FERP team will prepare a demo on your own data.',
+ demo_name='Restaurant name', demo_city='City', demo_send='Send on WhatsApp',
+ demo_note='WhatsApp opens with a ready message that already has your details — edit it before sending if you like.',
+ demo_msg='Hello, I would like to book a FERP demo.\nRestaurant: {name}\nCity: {city}',
+ search_btn='Search', search_title='Search the FERP site', search_ph='Search a video or a question…',
+ search_none='No matches. Try another word or ask the FERP assistant.',
+ search_video='Video', search_faq='FAQ', search_close='Close',
+)
+C['fr'].update(
+ demo_btn='Demander une démo',
+ demo_title='Essayez FERP sur votre restaurant',
+ demo_sub='Envoyez le nom de votre restaurant et votre ville, et l’équipe FERP prépare une démo sur vos propres données.',
+ demo_name='Nom du restaurant', demo_city='Ville', demo_send='Envoyer sur WhatsApp',
+ demo_note='WhatsApp s’ouvre avec un message prêt qui contient déjà vos informations — modifiez-le avant l’envoi si vous voulez.',
+ demo_msg='Bonjour, je souhaite une démo de FERP.\nRestaurant : {name}\nVille : {city}',
+ search_btn='Rechercher', search_title='Rechercher sur le site FERP', search_ph='Chercher une vidéo ou une question…',
+ search_none='Aucun résultat. Essayez un autre mot ou demandez à l’assistant FERP.',
+ search_video='Vidéo', search_faq='FAQ', search_close='Fermer',
+)
+C['tr'].update(
+ demo_btn='Demo isteyin',
+ demo_title='FERP’i kendi restoranınızda deneyin',
+ demo_sub='Restoran adınızı ve şehrinizi gönderin, FERP ekibi kendi verilerinizle bir demo hazırlasın.',
+ demo_name='Restoran adı', demo_city='Şehir', demo_send='WhatsApp’tan gönder',
+ demo_note='WhatsApp, bilgileriniz hazır yazılmış bir mesajla açılır — isterseniz göndermeden önce düzenleyin.',
+ demo_msg='Merhaba, FERP demo görmek istiyorum.\nRestoran: {name}\nŞehir: {city}',
+ search_btn='Ara', search_title='FERP sitesinde ara', search_ph='Video veya soru arayın…',
+ search_none='Eşleşme yok. Başka bir kelime deneyin veya FERP asistanına sorun.',
+ search_video='Video', search_faq='SSS', search_close='Kapat',
+)

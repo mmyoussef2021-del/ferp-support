@@ -101,17 +101,38 @@ def build_lang(lang):
   <a class="brand" href="{u('')}"><img src="{u('assets/img/ferp-logo.png')}" alt="FERP" width="120" height="34">
     <span class="sub">{T["brand_sub"]}</span></a>
   <nav aria-label="{esc(T["nav"][0])}"><ul>{nav}</ul></nav>
-  <div class="nav-cta">{_sw()}<button class="theme-toggle" type="button" aria-pressed="false" data-dark="{esc(T["theme_dark"])}" data-light="{esc(T["theme_light"])}" aria-label="{esc(T["theme_dark"])}" title="{esc(T["theme_dark"])}"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg></button>
-    <a class="btn btn-ghost btn-sm" href="{u('support/')}">{esc(T["btn_support"])}</a>
-    <a class="btn btn-primary btn-sm" href="{u('support/')}">{esc(T["btn_ask"])}</a></div>
+  <div class="nav-cta"><button class="search-open" type="button" aria-label="{esc(T["search_btn"])}" title="{esc(T["search_btn"])}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg></button>{_sw()}<button class="theme-toggle" type="button" aria-pressed="false" data-dark="{esc(T["theme_dark"])}" data-light="{esc(T["theme_light"])}" aria-label="{esc(T["theme_dark"])}" title="{esc(T["theme_dark"])}"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg></button>
+    <a class="btn btn-ghost btn-sm nav-ask" href="{u('support/')}">{esc(T["btn_ask"])}</a>
+    <a class="btn btn-primary btn-sm nav-demo" href="#demo">{esc(T["demo_btn"])}</a></div>
 </div></header>'''
+
+    def demo_block():
+        wa = 'https://wa.me/2010299927423'
+        return f'''<section class="demo-sec" id="demo"><div class="wrap">
+  <div class="demo-card">
+    <div class="demo-txt"><h2>{esc(T["demo_title"])}</h2><p>{esc(T["demo_sub"])}</p></div>
+    <form class="demo-form" data-wa="{wa}" data-msg="{esc(T["demo_msg"])}" data-note="{esc(T["demo_note"])}">
+      <label><span>{esc(T["demo_name"])}</span><input name="name" type="text" autocomplete="organization" required maxlength="80"></label>
+      <label><span>{esc(T["demo_city"])}</span><input name="city" type="text" autocomplete="address-level2" required maxlength="60"></label>
+      <button class="btn btn-primary" type="submit">{esc(T["demo_send"])}</button>
+      <p class="demo-note">{esc(T["demo_note"])}</p>
+    </form>
+  </div>
+</div></section>'''
+
+    def search_box():
+        return f'''<div class="sbox" id="sbox" hidden><div class="sbox-in" role="dialog" aria-modal="true" aria-label="{esc(T["search_title"])}">
+  <div class="sbox-bar"><input id="sq" type="search" placeholder="{esc(T["search_ph"])}" aria-label="{esc(T["search_ph"])}" autocomplete="off">
+    <button class="sbox-x" type="button" aria-label="{esc(T["search_close"])}">×</button></div>
+  <div class="sbox-out" id="sout"></div>
+</div></div>'''
 
     def footer():
         fp = ''.join(f'<li><a href="{u(p)}">{l}</a></li>' for l, p in T['ferp_pages'])
         vl = ''.join(f'<li><a href="{u("videos/s/" + s + "/")}">{esc(SEC_TITLE[s])} <span style="color:#a7adba">({COUNTS.get(SEC_AR[s], 0)})</span></a></li>' for s, _ in SECS)
         sp = ''.join(f'<li><a href="{u(p)}">{l}</a></li>' for l, p in zip(T['foot_support'], ['support/', 'support/faq/', 'support/request/']))
         cp = ''.join(f'<li><a href="{u(p)}">{l}</a></li>' for l, p in zip(T['foot_company'], ['company/', 'company/branches/', 'contact/']))
-        return f'''<footer><div class="wrap">
+        return demo_block() + search_box() + f'''<footer><div class="wrap">
   <div class="foot">
     <div><img src="{u('assets/img/ferp-logo.png')}" alt="FERP" width="110" height="31"><p>{esc(T["foot_desc"])}</p></div>
     <div><div class="h">{esc(T["foot_cols"][0])}</div><ul>{fp}</ul></div>
@@ -122,7 +143,7 @@ def build_lang(lang):
   <div class="copy"><span>{esc(T["foot_copy"])}</span><span>ultimate-ly.com · ultimate-erp.net</span></div>
 </div></footer>
 <script>window.L10N={json.dumps({k: T[k] for k in ["dir","watch","video","all_areas","results","search_ph","no_results","assistant_greet","assistant_typing","assistant_title","assistant_online","assistant_fallback","assistant_team","assistant_chat","video_player_title"]}, ensure_ascii=False)};</script>
-<script src="{u('assets/site.js')}" defer></script>
+<script src="{u('assets/search.js')}" defer></script><script src="{u('assets/site.js')}" defer></script>
 </body></html>'''
 
     def subnav(active):
