@@ -1,9 +1,0 @@
-<!doctype html><meta charset="utf-8"><body><div id="o">pending</div>
-<script>
-var h=location.hash.slice(1).split('|');
-var f=document.createElement('iframe');
-f.style.cssText='width:'+h[1]+'px;height:700px;border:0;position:absolute;left:-9999px';
-f.onload=function(){var d=f.contentDocument.documentElement, iw=f.contentWindow.innerWidth;
-document.getElementById('o').textContent='ZZ'+h[0]+'@'+h[1]+'='+(d.scrollWidth>iw+1?'OVER'+d.scrollWidth+'>'+iw:'ok')+'ZZ';};
-f.src='/ferp/'+h[0]+'/?p=1'; document.body.appendChild(f);
-</script>
