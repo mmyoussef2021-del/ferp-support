@@ -107,7 +107,7 @@ def build_lang(lang):
 </div></header>'''
 
     def demo_block():
-        wa = 'https://wa.me/2010299927423'
+        wa = 'https://wa.me/201029927423'
         return f'''<section class="demo-sec" id="demo"><div class="wrap">
   <div class="demo-card">
     <div class="demo-txt"><h2>{esc(T["demo_title"])}</h2><p>{esc(T["demo_sub"])}</p></div>

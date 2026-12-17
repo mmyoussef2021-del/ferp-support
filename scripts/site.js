@@ -81,7 +81,7 @@
       '<a class="fc-chip" href="https://wa.me/201029927423" target="_blank" rel="noopener">WhatsApp</a>' +
       '<a class="fc-chip" href="https://tawk.to/chat/6061c9a5067c2605c0bd4bcf/1f1uvncno" target="_blank" rel="noopener">' + esc(L.assistant_chat || "Support chat") + "</a>" +
       '<a class="fc-chip" href="mailto:ferp@ultimate-eg.net">ferp@ultimate-eg.net</a>' +
-      '<a class="fc-chip" href="tel:+2010299927423">+20 102 992 7423</a></div>';
+      '<a class="fc-chip" href="tel:+201029927423">+20 102 992 7423</a></div>';
   }
 
   var css =

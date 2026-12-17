@@ -13,7 +13,7 @@ REPO = Path(__file__).resolve().parents[1]
 ROOT = Path(os.environ.get('FERP_OUT') or (REPO / 'frontend' / 'ferp'))
 PREFIX = (os.environ.get('FERP_PREFIX', '/ferp') or '').rstrip('/')
 LANGS = ['ar', 'en', 'fr', 'tr']
-WA = 'https://wa.me/2010299927423'
+WA = 'https://wa.me/201029927423'
 
 SEARCH_SVG = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" '
               'stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/>'
